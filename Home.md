@@ -1,6 +1,6 @@
 Welcome to the class wiki.
 
-Homework should be posted in the [Homework](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Homework) section.
+Homework should be posted in the [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework) section.
 
 Please follow the [Documentation Guidelines](https://github.com/andydoro/IMA767_MEDP349_Fall2018/wiki/Documentation-Guidelines).
 
