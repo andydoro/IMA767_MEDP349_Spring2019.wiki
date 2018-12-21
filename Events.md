@@ -12,6 +12,37 @@ sound art installations along Staten Island's north shore from St. George to Sta
 Tribeca   
 light and sound installation 
 
+### Continuing
+
+### December 14 - January 27, 2019 
+[UVA, Counterparts](https://bitforms.art/exhibitions/uva-2018)  
+[Bitforms](https://bitforms.art/), LES
+
+### December 10 - February 1, 2019
+[voidAwake (){](http://www.newmediartspace.info/exhibitions/2019_voidawake/)  
+[New Media Artspace](http://newmediartspace.info/), Murray Hill
+
+### October 21 - February 19, 2019
+[Bruce Nauman, Disappearing Acts](https://www.moma.org/calendar/exhibitions/3852)  
+MOMA & PS1, Midtown & LIC
+
+### December 4 - February 24, 2019 
+[Julio Le Parc 1959](https://www.metmuseum.org/exhibitions/listings/2018/julio-le-parc-1959)  
+[Met Breuer](https://www.metmuseum.org/visit/met-breuer), UES
+
+### September 18 - March 31, 2019
+[Everything is Connected: Art & Conspiracy](https://www.metmuseum.org/exhibitions/listings/2018/everything-is-connected-art-and-conspiracy)  
+Met Breuer, UES
+
+### December 14 - March 31, 2019
+[The Road Ahead: Reimagining Mobility](https://www.cooperhewitt.org/channel/road-ahead/)   
+[Cooper Hewitt](https://www.cooperhewitt.org/), UES
+
+### September 28 - April 14, 2019
+[Programmed: Rules, Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed)  
+[Whitney Museum](https://whitney.org/), Meatpacking District
+
+
 ## February 
 
 ### February 10 - May 29
