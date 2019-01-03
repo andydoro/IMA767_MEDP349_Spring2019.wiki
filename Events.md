@@ -42,6 +42,11 @@ Met Breuer, UES
 [Programmed: Rules, Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed)  
 [Whitney Museum](https://whitney.org/), Meatpacking District
 
+## January
+
+### January 10 - February 16
+[Tatsuo Miyajima: Innumerable Life / Buddha](https://www.lissongallery.com/exhibitions/tatsuo-miyajima-innumerable-life-buddha)  
+[Lisson Gallery](https://www.lissongallery.com/), Chelsea 
 
 ## February 
 
