@@ -50,6 +50,10 @@ Met Breuer, UES
 
 ## February 
 
+### February 8 - March 31
+[Refiguring the Future](http://www.205hudsongallery.org/calendar/2018/02/09/refiguringthefuture)  
+[205 Hudson Gallery](http://www.205hudsongallery.org/), SoHo
+
 ### February 10 - May 29
 [The Value of Good Design](https://www.moma.org/calendar/exhibitions/5032)  
 [MOMA](https://www.moma.org/), Midtown
