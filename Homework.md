@@ -8,14 +8,14 @@ You must post assignments to the class homework page on the **preceding Tuesday,
   * [create github account](https://github.com/)
   * [fill out this survey](https://docs.google.com/forms/d/e/1FAIpQLSd19WPKe7AWH16bxK15IiemjA2AH1BUWcWpe2lmVrSZDj1-2w/viewform)
 * BUY 
-  * [Exploring Arduino by Jeremy Blum](https://www.exploringarduino.com/) (available at the Hunter Bookstore!)
+  * [Learn Electronics with Arduino by Jody Culkin and Eric Hagan](https://www.adafruit.com/product/3638) - may be available at the Hunter Bookstore
   * Arduino kit:
     * [Elegoo Starter kit](https://www.amazon.com/Elegoo-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4/) (best value!)  
     * [MetroX kit](https://www.adafruit.com/product/3588) (recommended)
     * [ARDX kit from Tinkersphere](http://tinkersphere.com/boards/1443-ardx-arduino-kit-nyc.html) (can buy in person)
 
 * READ
-  * Exploring Arduino Ch. 1.
+  * Learn Electronics with Arduino Ch. 1-3
   * 3-5 paragraph response to [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 (p1- 13) and Section 04 (p57-73). This is not a formal essay- feel free to respond to those parts which are interesting to you. create a new page in this wiki and **post your response in the wiki page below**
 
 * CODE
