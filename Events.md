@@ -58,6 +58,10 @@ Met Breuer, UES
 [The Value of Good Design](https://www.moma.org/calendar/exhibitions/5032)  
 [MOMA](https://www.moma.org/), Midtown
 
+### February 21 - April 21
+[Refiguring Binaries](https://pioneerworks.org/exhibitions/refiguring-binaries/)  
+[Pioneer Works](https://pioneerworks.org/), Red Hook
+
 ## March
 
 ### March 1 - April 14
