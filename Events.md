@@ -48,6 +48,10 @@ Met Breuer, UES
 [Tatsuo Miyajima: Innumerable Life / Buddha](https://www.lissongallery.com/exhibitions/tatsuo-miyajima-innumerable-life-buddha)  
 [Lisson Gallery](https://www.lissongallery.com/), Chelsea 
 
+### January 22 - May 26
+[Net Art's Archival Poetics](https://www.newmuseum.org/exhibitions/view/the-art-happens-here-net-art-s-archival-poetics)  
+[New Museum](https://www.newmuseum.org/), LES
+
 ## February 
 
 ### February 8 - March 31
