@@ -16,7 +16,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 * READ
   * Learn Electronics with Arduino Ch. 1-3
-  * 3-5 paragraph response to [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 (p1- 13) and Section 04 (p57-73). This is not a formal essay- feel free to respond to those parts which are interesting to you. create a new page in this wiki and **post your response in the wiki page below**
+  * 3-5 paragraph response to [Design Noir](https://www.dropbox.com/s/wrz01z9h5cl0xno/design-noir-resized.pdf?dl=0) Section 01 (p1- 13) and Section 04 (p57-73). This is not a formal essay- feel free to respond to those parts which are interesting to you. create a new page in this wiki and **post your response in the wiki page below**
 
 * CODE
   * Once you have your Arduino Starter Kit, try to get [blink](https://www.arduino.cc/en/Tutorial/Blink) running. Try modifying it.
