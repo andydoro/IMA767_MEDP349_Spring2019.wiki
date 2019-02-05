@@ -60,7 +60,8 @@ Met Breuer, UES
 
 ### February 9-10
 [Refiguring the Future conference](https://hunter.cuny.edu/event/refiguring-the-future-conference/)  
-[Kaye Playhouse](https://hunter.cuny.edu/venue/kaye-playhouse-68th-st-campus/), UES
+[Kaye Playhouse](https://hunter.cuny.edu/venue/kaye-playhouse-68th-st-campus/), UES 
+[Knockdown Center](https://knockdown.center/), Maspeth
 
 ### February 10 - May 29
 [The Value of Good Design](https://www.moma.org/calendar/exhibitions/5032)  
