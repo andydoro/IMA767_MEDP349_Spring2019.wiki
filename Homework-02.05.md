@@ -6,5 +6,5 @@ The section also brought to mind multimedia artist Robin Rimbaud, also known as 
 
 Perhaps it's a stretch, but I connect these two sections together by thinking of these "beta-testers" as critical designers. They bend objects to their will, not those of corporate interests and in doing so ask questions about industrial agendas versus our own needs; demanding the extra functionality the futurologists want you to have and asking why it isn't inherently available in the design, with motives are more akin to Loizeau and Toran.
 
-"Blink"
-<iframe width="640" height="564" src="https://player.vimeo.com/video/315735810" frameborder="0" allowFullScreen mozallowfullscreen webkitAllowFullScreen></iframe>
+"Blink":
+[Link to Vimeo](https://vimeo.com/315735810)
