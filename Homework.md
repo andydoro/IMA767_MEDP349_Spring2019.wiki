@@ -55,3 +55,4 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * Kaila - [Week1:Response](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-%231-Homework:-Response-to-Design-Noir)
 * John - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Design-Noir-Response)
 * Cynthia - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Dystopian-Dreams-Indeed!)
+* Jamika - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Jamika's-HW)
