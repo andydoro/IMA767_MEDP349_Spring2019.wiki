@@ -54,3 +54,4 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * James - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.05)
 * Kaila - [Week1:Response](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-%231-Homework:-Response-to-Design-Noir)
 * John - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Design-Noir-Response)
+* Cynthia - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Dystopian-Dreams-Indeed!)
