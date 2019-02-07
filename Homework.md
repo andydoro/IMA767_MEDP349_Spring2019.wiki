@@ -19,6 +19,9 @@ You must post assignments to the class homework page on the **preceding Tuesday,
   * Using [Knightrider](https://www.youtube.com/watch?v=oNyXYPhnUIs) as your inspiration, create your own flashing LED pattern using 3 to 8 LEDs, [digitalWrite](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/) and [delay](https://www.arduino.cc/reference/en/language/functions/time/delay/). [Document your work well](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md) with a video and post your [well-commented code](https://www.arduino.cc/en/Reference/StyleGuide) on Github with a link below.
   * Create an issue in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Spring2019/issues) section of the class repo. These can be any questions you might be struggling with. Also, take a look at issues posted by your peers and try to answer any that you can. You are also highly encouraged to start a conversation about anything related to the class in the [Issues](https://github.com/andydoro/IMA767_MEDP349_Spring2019/issues) section.
 
+### Your Homework
+
+*
 
 ## Week 1
 
@@ -47,7 +50,6 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 ### Your Homework
 
-* Andy - [my homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Andy's-homework-example)
 * Richard - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/hw-response-2-6)
 * James - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.05)
 * Kaila - [Week1:Response](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-%231-Homework:-Response-to-Design-Noir)
