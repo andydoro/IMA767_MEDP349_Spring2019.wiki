@@ -7,7 +7,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * READ
   * Bret Victor - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
   * Learn Electronics with Arduino Ch. 4-5
-  * [Metro Experimenter's Guide](https://learn.adafruit.com/experimenters-guide-for-metro) - [Intro](https://learn.adafruit.com/experimenters-guide-for-metro/intro) and [CIRC01: Blinking LED](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+  * [Metro Experimenter's Guide](https://learn.adafruit.com/experimenters-guide-for-metro) - [Intro](https://learn.adafruit.com/experimenters-guide-for-metro/intro), [Electronics Primer](https://learn.adafruit.com/experimenters-guide-for-metro/electronics-primer-a888d35e-af0c-47f3-bec9-3e950b528c78), [Programming Primer](https://learn.adafruit.com/experimenters-guide-for-metro/programming-primer-2), and [CIRC01: Blinking LED](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
   * [Ladyada's Learn Arduino](https://learn.adafruit.com/series/ladyadas-learn-arduino) - read them all, #0, #1, and #2
   * [Arduino Programming Terms and Environments](https://itp.nyu.edu/physcomp/lessons/programming/programming-terms-and-programming-environments/) - intro to the Arduino IDE and basic programming concepts
 
