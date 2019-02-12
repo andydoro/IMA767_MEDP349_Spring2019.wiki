@@ -1,5 +1,5 @@
 
-`cpp
+```cpp
 int ledPins[] = {2, 3, 4, 5, 6, 7}; //An array to hold the pin each LED is connected to
 
 void setup()
@@ -125,5 +125,5 @@ void inAndOut() {
     delay(delayTime);
   }
 }
-`
+```
 [Knight Rider Effect Video](https://www.youtube.com/watch?v=ZzfAmgYKLU8&t=6s)
