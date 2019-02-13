@@ -1,5 +1,23 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## week 3 
+### due 2/19
+
+- READ 
+  - Learning Electronics, Ch. 6-7
+  - Langdon Winner, [Do Artifacts Have Politics?](https://www.cc.gatech.edu/~beki/cs4001/Winner.pdf)
+
+- FOLLOW 
+  - This tutorial on [LED fading](https://www.arduino.cc/en/tutorial/fade)
+- TO DO
+  -  Create something interesting using `analogWrite`. If you want, you can try using this method with an RGB LED(s) to create different colors. Try using some of the new methods we’ve learned, such as `if` and `else` statements. 
+  - Start thinking about what you would like to do for your [midterm project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/midterm.md). Write up a paragraph with what you’d like to create, your intent, and include some design sketches. Start thinking about what materials you might need and begin collecting them.
+
+### Your Homework
+
+* 
+
+
 ## Week 2
 
 ### due 2/12
