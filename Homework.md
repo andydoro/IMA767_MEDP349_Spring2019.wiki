@@ -23,7 +23,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 * John - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Knightrider-Assignment)
 * James - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.12)
-
+* Jessica - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2-%7C-Jessica-Garcia)
 ## Week 1
 
 ### due 2/5
