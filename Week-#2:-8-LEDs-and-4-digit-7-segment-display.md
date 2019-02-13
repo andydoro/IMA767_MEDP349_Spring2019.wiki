@@ -1,4 +1,4 @@
-Here's the code I used for the 8 LED lights. Video currently uploading, will post shortly. 
+Here's the code I used for the 8 LED lights. Video [here.](https://www.youtube.com/watch?v=GAwI-u1pf7k)
 
 ```cpp
 //i used the integers set in circ02 code bc this was straightforward
