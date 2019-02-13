@@ -10,7 +10,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 - FOLLOW 
   - This tutorial on [LED fading](https://www.arduino.cc/en/tutorial/fade)
 - TO DO
-  -  Create something interesting using `analogWrite` and/or the `[tone](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)` function. If you want, you can try using this method with an RGB LED(s) to create different colors. Try using some of the new methods we’ve learned, such as `if` and `else` statements. 
+  -  Create something interesting using `analogWrite` and/or the [`tone`](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/) function. If you want, you can try using this method with an RGB LED(s) to create different colors. Try using some of the new methods we’ve learned, such as `if` and `else` statements. 
   - Start thinking about what you would like to do for your [midterm project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/midterm.md). Write up a paragraph with what you’d like to create, your intent, and include some design sketches. Start thinking about what materials you might need and begin collecting them.
 
 ### Your Homework
