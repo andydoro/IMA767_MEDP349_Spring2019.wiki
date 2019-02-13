@@ -16,7 +16,8 @@ So instead of hooking it up to resistors, I just plugged the ground for each of 
 
 You can find my code below. Frankly, a lot of it was copypaste, but I'm still tinkering with the code to get it to go back and forth. Let me know what you think!
 
-`void setup() {
+```cpp
+void setup() {
   // put your setup code here, to run once: tell the microcontroller what pin is an output
     pinMode(2,OUTPUT);
     pinMode(3, OUTPUT);
@@ -51,6 +52,7 @@ void loop(){
   digitalWrite(2, LOW);  //Turns on LED 1 (port 2)
   delay(200);
 
-}`
+}
+```
 
 See y'all tomorrow!
