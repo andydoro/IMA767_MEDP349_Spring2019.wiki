@@ -66,7 +66,7 @@ void oneAfterAnotherNoLoop(){
 //most comments from circ02 code, left in for clarity
 ```
 
-Here's the code for the 4-digit 7-segment display. Video currently uploading, will post shortly.
+Here's the code for the 4-digit 7-segment display. Video [here](https://www.youtube.com/watch?v=KNIDubwzj0M&t=4s).
 ```cpp
 // I used the following resources:
 //https://www.youtube.com/watch?v=QRWN95K400w
