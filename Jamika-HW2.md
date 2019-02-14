@@ -1,4 +1,4 @@
-
+```cpp
  int ledPins[] = {2,3,4,5,6,7,8,9};
                               
                                  
@@ -46,7 +46,7 @@ void oneAfterAnotherNoLoop(){
   digitalWrite(ledPins[3], LOW);  
   delay(50);                          
 }
-
+```
 
 
 Link to video: https://vimeo.com/316949985
