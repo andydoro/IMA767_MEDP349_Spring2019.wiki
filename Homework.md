@@ -4,7 +4,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ### due 2/19
 
 - READ 
-  - Learning Electronics, Ch. 6-7
+  - Learn Electronics, Ch. 6-7
   - Langdon Winner, [Do Artifacts Have Politics?](https://www.cc.gatech.edu/~beki/cs4001/Winner.pdf)
 
 - FOLLOW 
