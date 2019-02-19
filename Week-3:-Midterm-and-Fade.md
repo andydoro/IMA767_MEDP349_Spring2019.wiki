@@ -1,0 +1,5 @@
+Midterm Proposal
+
+For my midterm project, I will create a lamp shade to demonstrate how light is diffused and softened with a light-scattering medium. I will use card stock and tissue paper to the filter light. The paper will be gray, beige, and white; the sheets will be folded, cut, and layered over each other. I will use a LED or incandescent lightbulb. The light source can be either because the project will focus not on the light source but on how the card stock and tissue paper impact the light's harshness. I have brainstormed three variations for the lampshade: a seashell, a cutaway, and a flame. I will work with the paper to identify what variation works best to execute my idea. While each variation demonstrates how light can be diffused, I want to give myself the creative space to make this determination once in the process. 
+
+Sketches and video link to be placed here tomorrow -- currently uploading. Will update this then.
