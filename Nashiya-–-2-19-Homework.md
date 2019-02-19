@@ -35,7 +35,7 @@ setColor(ledDigitalOne, CYAN);
 
 void randomColor(){
   //to randomize the colors
-  int rand = random(0; sizeof(COLORS) / 2);
+  int rand = random(0; sizeof(COLORS) / 2);   //error message here
   setColor(ledDigitalOne, COLORS[rand]);
   delay(1000);
 }
