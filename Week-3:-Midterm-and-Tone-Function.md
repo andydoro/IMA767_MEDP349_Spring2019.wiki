@@ -21,3 +21,56 @@ Ideation sketches:
 4. Lightbulb
 
 ![](https://i.postimg.cc/Bvw6bG6F/IMG-6608.jpg)
+
+**Tone Function**
+
+Video [here.](https://www.youtube.com/watch?v=tFjVqrHXvzg)
+
+
+```cpp
+int buzzer = 12;
+int frequency = 330;
+
+void setup() {
+  // put your setup code here, to run once:
+pinMode(buzzer, OUTPUT);
+
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+
+if (buzzer > frequency){
+    analogWrite (buzzer, frequency);
+    delay (1000);
+} 
+else { analogWrite (buzzer, LOW);
+}
+
+tone(buzzer,440); //A
+delay(1000);
+;
+
+tone(buzzer,370); //F#
+delay(1000);
+
+tone(buzzer,330); //E
+delay(500);
+
+tone(buzzer,370); //F#
+delay(200);
+
+tone(buzzer,330); //E
+delay(400);
+
+tone(buzzer,294); //D
+delay(500);
+
+tone(buzzer,330); //E
+delay(500);
+
+}
+
+
+```
