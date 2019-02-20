@@ -1,5 +1,21 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 4
+### due 2/26
+
+* READ:
+  * [Making Interactive Art: Set the Stage, Then Shut Up and Listen](http://www.tigoe.com/blog/category/physicalcomputing/405/)
+  * [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
+  * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
+  * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
+ * Learn Elecronics, Ch. 9
+
+* TO DO:
+  * Follow [CIRC07](https://learn.adafruit.com/experimenters-guide-for-metro/circ07-intro) and [CIRC08](https://learn.adafruit.com/experimenters-guide-for-metro/circ08-intro) to understand digital inputs and analog inputs. 
+  * Make sure you understand the Serial Monitor by following [Analog Read Serial tutorial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
+  * Continue to work on your midterm project. Be prepared to discuss your idea in class next week.
+  * Create a project with the Arduino that responds to user input AND uses arrays and for loops **bring in your projects!**
+
 ## Week 3 
 ### due 2/19
 
