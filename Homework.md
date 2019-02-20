@@ -35,6 +35,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * James's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.19)
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Midterm-Idea-and-RGB-Color-Change)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-3-Homework)
+* Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2.20-Richard-Lu)
 
 ## Week 2
 
