@@ -64,7 +64,6 @@ void loop()
 ```
 
 ![Breadboard Layout](https://imgur.com/a/QKM8spX)
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/QKM8spX"><a href="//imgur.com/QKM8spX"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 "Pentatonic Piano":
 [Link to Vimeo](placeholder)
