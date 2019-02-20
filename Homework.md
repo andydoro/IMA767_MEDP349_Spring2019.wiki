@@ -16,7 +16,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ### Your Homework
 
 * Kaila's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-3:-Midterm-and-Tone-Function)
-
+* James's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.19)
 
 ## Week 2
 
