@@ -1,3 +1,9 @@
+Midterm proposal
+
+As a kid, my brother's ceiling was covered in glow in the dark stars glued to the ceiling. I enjoyed the effect but adhering things to a ceiling is imperfect and static. The stars don't change. My thought is inspired by [this project] (https://web.archive.org/web/20180613190616/http://www.essentialkids.com.au/activities/kids-worksheets/diy-night-light-20131113-2xghu). An initial idea is replacing the LED candle with an RGB LED which could change color over time, installed in the mason jar.
+
+![](https://i.imgur.com/4jFOGzt.jpg)
+
 ```cpp
 /*Modified from:
   Exploring Arduino - Code Listing 5-2: Pentatonic Micro Piano
