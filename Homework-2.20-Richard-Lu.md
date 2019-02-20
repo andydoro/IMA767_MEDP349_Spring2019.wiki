@@ -9,6 +9,7 @@ Every morning when I wake up, I find myself in a dark room. Since middle school,
 
 ## Summary
 Plays a melody; lights up an LED to that melody.
+![](https://github.com/rxnaij/Intro-to-Physical-Computing-Projects/blob/master/HW%202.20/images/tone.jpg)
 
 [Video](https://www.youtube.com/watch?v=3HG04vJhWPI)
 
