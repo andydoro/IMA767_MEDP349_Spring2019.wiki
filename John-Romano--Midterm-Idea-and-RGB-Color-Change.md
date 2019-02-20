@@ -43,5 +43,6 @@ void setColor(int red, int green, int blue)
   analogWrite(greenPin, green);
   analogWrite(bluePin, blue);  
 }
+```
 
-> this is a good start! I think you should experiment with different code techniques to do more gradual color shifts.
+> this is a good start and good practice for using color LEDs in your midterm project. I think you should experiment with different code techniques to do more gradual color shifts.
