@@ -4,7 +4,7 @@ As a kid, my brother's ceiling was covered in glow in the dark stars glued to th
 
 ![](https://i.imgur.com/4jFOGzt.jpg)
 
-Code and video for "Pentatonic Piano"
+Code, breadboard layout, and video for "Pentatonic Piano"
 
 ```cpp
 /*Modified from:
