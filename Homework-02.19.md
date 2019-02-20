@@ -66,4 +66,4 @@ void loop()
 ![Breadboard Layout](https://i.imgur.com/iOhGTIM.png)
 
 "Pentatonic Piano":
-[Link to Vimeo](placeholder)
+[Link to Vimeo](https://vimeo.com/318343814)
