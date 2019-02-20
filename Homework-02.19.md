@@ -63,7 +63,7 @@ void loop()
 }
 ```
 
-![Breadboard Layout](https://imgur.com/a/QKM8spX)
+![Breadboard Layout](https://i.imgur.com/iOhGTIM.png)
 
 "Pentatonic Piano":
 [Link to Vimeo](placeholder)
