@@ -74,3 +74,5 @@ delay(500);
 
 
 ```
+
+> your code looks good, but really for `analogWrite` you should enter a value between 0 and 255 (perhaps 0 in this case?). `digitalWrite` is for writing values of `HIGH` or `LOW`
