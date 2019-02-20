@@ -17,7 +17,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 * Kaila's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-3:-Midterm-and-Tone-Function)
 * James's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.19)
-* John [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Midterm-Idea)
+* John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano--Midterm-Idea-and-RGB-Color-Change)
 
 ## Week 2
 
