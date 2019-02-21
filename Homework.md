@@ -16,6 +16,10 @@ You must post assignments to the class homework page on the **preceding Tuesday,
   * Continue to work on your midterm project. Be prepared to discuss your idea and progress in class next week.
   * Create a project with the Arduino that responds to user input AND uses arrays and for loops. **bring in your projects!**
 
+### Your Homework
+
+*
+
 ## Week 3 
 ### due 2/19
 
