@@ -75,6 +75,10 @@ Met Breuer, UES
 [Refiguring Binaries](https://pioneerworks.org/exhibitions/refiguring-binaries/)  
 [Pioneer Works](https://pioneerworks.org/), Red Hook
 
+### February 23 - March 10
+[Technopolis 2019](https://www.bam.org/kids/2019/teknopolis-2019)  
+[BAM](https://www.bam.org/), Fort Greene
+
 ## March
 
 ### March 1 - April 14
