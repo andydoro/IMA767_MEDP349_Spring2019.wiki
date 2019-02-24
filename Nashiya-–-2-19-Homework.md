@@ -1,48 +1,57 @@
 
-int ledDigitalOne[] = {9, 10, 11};
-
-// 9 - RED
-// 10 - GREEN
-// 11- BLUE
-
- const boolean ON = LOW;
- const boolean OFF = HIGH;
-
- const boolean RED[] = {ON, OFF, OFF};
- const boolean GREEN[] = {OFF, ON, OFF};
- const boolean BLUE[] = {OFF, OFF, ON};
- const boolean YELLOW[] = {ON, ON, OFF};
- const boolean CYAN[] = {OFF, ON, ON};
- const boolean MAGENTA[] = {ON, OFF, ON};
- const boolean WHITE[] = {ON, ON, ON};
- const boolean BLACK[] = {OFF, OFF, OFF};
-
-
- const boolean* COLORS[] =
- {RED, GREEN, BLUE, YELLOW, CYAN, MAGENTA, WHITE, BLACK};
-
+int bluePin = 9;
+int greenPin = 10;
+int redPin = 11;
+int blueVal;
+int greenVal;
+int redVal;
 
 void setup() {
-for(int i = 0; i < 3; i++) {
-  // to move between the 3 output pins
-  pinMode(ledDigitalOne[i], OUTPUT);
+
+  pinMode(bluePin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
+  pinMode(redPin, OUTPUT);
+  digitalWrite(bluePin, HIGH);
+  digitalWrite(greenPin, HIGH);
+  digitalWrite(redPin, HIGH);
 }
-}
+
 
 void loop() {
-setColor(ledDigitalOne, CYAN);
-}
+ 
+  int redVal = 255;
+  int blueVal = 0;
+  int greenVal = 0;
+  for( int i = 0 ; i < 255 ; i += 1 ){
+    greenVal += 1;
+    redVal -= 1;
+    analogWrite( greenPin, 255 - greenVal );
+    analogWrite( redPin, 255 - redVal );
 
-void randomColor(){
-  //to randomize the colors
-  int rand = random(0; sizeof(COLORS) / 2);   //error message here
-  setColor(ledDigitalOne, COLORS[rand]);
-  delay(1000);
-}
+    delay(15);
+  }
+ 
+  redVal = 0;
+  blueVal = 0;
+  greenVal = 255;
+  for( int i = 0 ; i < 255 ; i += 1 ){
+    blueVal += 1;
+    greenVal -= 1;
+    analogWrite( bluePin, 255 - blueVal );
+    analogWrite( greenPin, 255 - greenVal );
 
+    delay(15);
+  }
+ 
+  redVal = 0;
+  blueVal = 255;
+  greenVal = 0;
+  for( int i = 0 ; i < 255 ; i += 1 ){
+    redVal += 1;
+    blueVal -= 1;
+    analogWrite( redPin, 255 - redVal );
+    analogWrite( bluePin, 255 - blueVal );
 
-void setColor(int* led, const boolean* color) {
-  for(int i = 0; i < 3; i++){
-    digitalWrite(led[i], color[i]);
+    delay(15);
   }
 }
