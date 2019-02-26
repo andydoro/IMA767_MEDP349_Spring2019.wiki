@@ -14,3 +14,6 @@ Considerations:
 Sketch:
 
 ![](https://i.postimg.cc/DZTYSQsY/366126-DF-B78-F-48-F8-BF36-124-DCA876868.jpg)
+
+
+Currently uploading array project video. Will post shortly.
