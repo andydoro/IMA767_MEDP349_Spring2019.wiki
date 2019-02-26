@@ -1,4 +1,8 @@
-For this week I decided to make a project where pushing the button makes the LED light blink. I wanted the speed of the push to affect the speed of the blink. Here is the [video](https://www.youtube.com/watch?v=eh3uyRNjzkM) to my project. I basically took what we learned last week and expanded on it.
+For this week I decided to make a project where pushing the button makes the LED light blink. I wanted the speed of the push to affect the speed of the blink. 
+
+Here is the [video](https://www.youtube.com/watch?v=eh3uyRNjzkM) to my project. 
+
+I basically took what we learned last week and expanded on it.
 
 ```cpp
 int inPin = 2;                  // the number of the input pin
