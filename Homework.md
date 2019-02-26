@@ -18,7 +18,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 ### Your Homework
 
-*
+* Kaila's [homework] (https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/W4-HW)
 
 ## Week 3 
 ### due 2/19
