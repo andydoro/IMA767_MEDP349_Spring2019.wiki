@@ -18,7 +18,7 @@ Sketch:
 
 **Inputs, For Loops, Arrays**
 
-Video[here.](https://www.youtube.com/watch?v=GrpmcNV1li8)
+Video [here.](https://www.youtube.com/watch?v=GrpmcNV1li8)
 
 Code:
 ```cpp
