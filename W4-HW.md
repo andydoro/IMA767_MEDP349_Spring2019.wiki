@@ -1,4 +1,4 @@
-Midterm Project 
+**Midterm Project** 
 
 Notes:
 * Leaning towards using "seashell" ideation for my light sculpture because:
@@ -16,9 +16,9 @@ Sketch:
 ![](https://i.postimg.cc/DZTYSQsY/366126-DF-B78-F-48-F8-BF36-124-DCA876868.jpg)
 
 
-Arrays, For Loops, Input
+**Inputs, For Loops, Arrays**
 
-Currently uploading array project video. Will post shortly.
+Video[here.](https://www.youtube.com/watch?v=GrpmcNV1li8)
 
 Code:
 ```cpp
