@@ -16,4 +16,58 @@ Sketch:
 ![](https://i.postimg.cc/DZTYSQsY/366126-DF-B78-F-48-F8-BF36-124-DCA876868.jpg)
 
 
+Arrays, For Loops, Input
+
 Currently uploading array project video. Will post shortly.
+
+Code:
+```cpp
+const int buttonPin = 2; 
+int timer = 200;           // The higher the number, the slower the timing.
+int ledPins[] = { 7, 4, 3, 6, 5, };       // an array of pin numbers to which LEDs are attached
+int pinCount = 7;           // the number of pins (i.e. the length of the array)
+int buttonState = 0;
+int thisPin = 0;
+
+void setup() {
+  // the array elements are numbered from 0 to (pinCount - 1).
+  // use a for loop to initialize each pin as an output:
+  for (int thisPin = 0; thisPin < pinCount; thisPin++) {
+    pinMode(ledPins[thisPin], OUTPUT);
+  }
+  pinMode(buttonPin, INPUT);
+}
+
+void loop() {
+  //read state of pushbutton value
+  buttonState = digitalRead(buttonPin);
+
+  if (buttonState == HIGH) {
+    // turn LED on:
+    digitalWrite(ledPins[thisPin], HIGH);
+ 
+  }
+ // loop from the lowest pin to the highest: 
+  for (int thisPin = 0; thisPin < pinCount; thisPin++) {
+    // turn the pin on:
+    digitalWrite(ledPins[thisPin], HIGH);
+    delay(timer);
+    // turn the pin off:
+    digitalWrite(ledPins[thisPin], LOW);
+//for button being pushed
+;
+  }
+
+  // loop from the highest pin to the lowest:
+  for (int thisPin = pinCount - 1; thisPin >= 0; thisPin--) {
+    // turn the pin on:
+    digitalWrite(ledPins[thisPin], HIGH);
+    delay(timer);
+    // turn the pin off:
+    digitalWrite(ledPins[thisPin], LOW); 
+    
+    } }
+
+ 
+
+```
