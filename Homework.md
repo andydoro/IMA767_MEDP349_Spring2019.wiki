@@ -1,5 +1,27 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 5
+### due 3/5
+
+* READ about I<sup>2</sup>C and SPI communication
+  * These tutorials are also helpful: 
+    * [Asynchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/serial-communication-the-basics/)
+    * [Synchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/synchronous-serial-communication-the-basics/)
+
+* WATCH these videos:
+  * [Video: Synchronous Serial - Intro](https://vimeo.com/111224388)
+  * [Video: Synchronous Serial - I2C](https://vimeo.com/111239036)
+
+* Make sure you understand how to install Arduino libraries
+  * [Arduino Libraries Tutorial](https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use)
+
+* CODE: continue working on the in-class assignment using the [BME280](https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout). Make an interactive system using the sensor, or use another sensor in your Arduino kit. Feel free to use any items in your Arduino kit, particularly some of the ones you aren't familiar with yet and want to explore. You can refer to the [Elegoo documentation](https://www.elegoo.com/tutorial/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2018.09.20.zip) if you need more information.
+
+* Keep working on your midterm project! Post construction photos, inspiration, sketches, schematics, code, etc. 
+
+### Your Homework
+* 
+
 ## Week 4
 ### due 2/26
 
