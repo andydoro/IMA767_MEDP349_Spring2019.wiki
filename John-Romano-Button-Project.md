@@ -47,3 +47,6 @@ void loop()
     digitalWrite(outPin, ledValue);
   }
 }
+```
+
+> John- this is great, very elegant interaction. I really like this even though it doesn't strictly follow the assignment in that I wanted you to try to use arrays. very elegant code and great use of `millis()`!
