@@ -3,8 +3,9 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ## Week 5
 ### due 3/5
 
-* READ about I<sup>2</sup>C and SPI communication
-  * These tutorials are also helpful: 
+* READ   
+  * Learn Elecronics, Ch. 9
+  * These tutorials about I<sup>2</sup>C and SPI communication are helpful: 
     * [Asynchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/serial-communication-the-basics/)
     * [Synchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/synchronous-serial-communication-the-basics/)
 
