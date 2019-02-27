@@ -72,6 +72,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * Richard - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2.13-Richard-Lu)
 * Kaila - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-%232:-8-LEDs-and-4-digit-7-segment-display)
 * Jamika - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Jamika-HW2)
+* Belinda [homework](https://github.com/liangbelinda/creativecode/wiki/Week-2-Homework)
 
 ## Week 1
 
