@@ -1,4 +1,4 @@
-This week, I opted to expand on my project from last week. More details in the video below.
+This week, I opted to expand on my project from last week, modifying the code to make use of arrays and for loops.  More details in the video below.
 
 ```cpp
 /*Modified from:
