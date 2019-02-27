@@ -4,7 +4,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ### due 3/5
 
 * READ   
-  * Learn Elecronics, Ch. 9
+  * Learn Electronics, Ch. 9
   * These tutorials about I<sup>2</sup>C and SPI communication are helpful: 
     * [Asynchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/serial-communication-the-basics/)
     * [Synchronous Serial Communication](https://itp.nyu.edu/physcomp/lessons/serial-communication/synchronous-serial-communication-the-basics/)
@@ -31,7 +31,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
   * [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
   * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
   * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
-  * Learn Elecronics, Ch. 9
+  * Learn Electronics, Ch. 9
 
 * TO DO:
   * Follow [CIRC07](https://learn.adafruit.com/experimenters-guide-for-metro/circ07-intro) and [CIRC08](https://learn.adafruit.com/experimenters-guide-for-metro/circ08-intro) to understand digital inputs and analog inputs. 
