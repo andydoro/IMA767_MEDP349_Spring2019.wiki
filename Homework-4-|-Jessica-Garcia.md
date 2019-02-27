@@ -10,7 +10,7 @@ Here are a few pictures of my breadboard layout. Being that it used multiple LED
 
 Edit: How could I forget to put the code in here?! LOL Sorry about that folks. You can find the code I used below:
 
-``const int buttonPin = 8;     // the number of the pushbutton pin
+`const int buttonPin = 8;     // the number of the pushbutton pin
 int timer = 30;           // The higher the number, the slower the timing.
 int ledPins[] = {
   2, 3, 4, 5, 6
@@ -51,4 +51,4 @@ void loop() {
     digitalWrite(ledPins[thisPin], LOW);
   }
   }
-}``
+}`
