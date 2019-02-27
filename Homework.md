@@ -18,7 +18,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 * CODE: continue working on the in-class assignment using the [BME280](https://learn.adafruit.com/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout). Make an interactive system using the sensor, or use another sensor in your Arduino kit. Feel free to use any items in your Arduino kit, particularly some of the ones you aren't familiar with yet and want to explore. You can refer to the [Elegoo documentation](https://www.elegoo.com/tutorial/Elegoo%20Super%20Starter%20Kit%20for%20UNO%20V1.0.2018.09.20.zip) if you need more information.
 
-* Keep working on your midterm project! Post construction photos, inspiration, sketches, schematics, code, etc.  
+* Keep working on your midterm project! Post construction photos, inspiration, sketches, schematics, code, etc. Describe your progress so far, including where you're getting stuck or critical design decisions you are weighing. 
 
 ### Your Homework
 * 
