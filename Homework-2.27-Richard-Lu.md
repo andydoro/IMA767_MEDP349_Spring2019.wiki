@@ -7,10 +7,12 @@ Video forthcoming!
 
 ## Code
 
-[https://github.com/rxnaij/Intro-to-Physical-Computing-Projects/blob/master/HW%202.27/input_leds/input_leds.ino](Code for HW)
+[Code for HW](https://github.com/rxnaij/Intro-to-Physical-Computing-Projects/blob/master/HW%202.27/input_leds/input_leds.ino)
 
 I figured since everyone else does it, I could also copy-paste the code right here.
-`/*
+
+```
+/*
   Analog Input, but with Serial Plotter!
  Demonstrates analog input by reading an analog sensor on analog pin 0 and
  turning on and off a light emitting diode(LED)  connected to digital pin 13.
@@ -81,4 +83,5 @@ void loop() {
   }
  
   delay(20);
-}`
+}
+```
