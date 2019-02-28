@@ -11,7 +11,7 @@ Video forthcoming!
 
 I figured since everyone else does it, I could also copy-paste the code right here.
 
-```
+```cpp
 /*
   Analog Input, but with Serial Plotter!
  Demonstrates analog input by reading an analog sensor on analog pin 0 and
