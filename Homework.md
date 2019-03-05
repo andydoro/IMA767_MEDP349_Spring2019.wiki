@@ -1,5 +1,22 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 6
+### due 3/12
+
+* WATCH:
+  * [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
+
+* CODE: 
+  * Follow [CIRC04](https://learn.adafruit.com/experimenters-guide-for-metro/circ04-intro) to control a servo motor.
+  * Modify the code / behavior in some interesting way.
+
+* Keep working on your midterm project! Make sure to [document](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md) your work as you go so you'll have good documentation by the end of your project.
+
+### Your Homework
+* 
+
+
+
 ## Week 5
 ### due 3/5
 
