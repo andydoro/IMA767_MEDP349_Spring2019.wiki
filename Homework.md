@@ -42,6 +42,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.05)
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-BME280-And-Midterm-Update)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-5-Homework)
+* Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-3.6-Richard-Lu)
 
 ## Week 4
 ### due 2/26
