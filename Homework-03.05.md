@@ -50,10 +50,10 @@ void loop() {
 }
 ```
 
-"Theremin":
+"Theremin":<br>
 [Link to Vimeo](https://vimeo.com/321633054)
 
-Midterm:
+Midterm:<br>
 For the midterm, I've slowly started moving from conceptualizing to gathering materials. I picked up a cheap mason jar to experiment with from Michaels. I decided to shift from stars to leaves, with the idea of projecting a sort of gothic imagery with the LED lights.
 
 I need to buy paint (though I may have what I need already) and start assembling the physical components. I also need to continue research on a controller I can install in the mason jar to control the LED and work on the code. 
