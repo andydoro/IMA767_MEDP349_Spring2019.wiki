@@ -6,7 +6,8 @@ I've been messing with the code trying to make a hybrid between the pushbutton a
 
 For example, this is the "excerpt" I'm getting from the pushbutton code:
 
-`// constants won't change. They're used here to set pin numbers:
+```cpp
+// constants won't change. They're used here to set pin numbers:
 **const int buttonPin = 8;     // the number of the pushbutton pin**
 const int ledPin =  4;      // the number of the LED pin
 
@@ -18,13 +19,17 @@ void setup() {
   pinMode(ledPin, OUTPUT);
  ** // initialize the pushbutton pin as an input:**
   **pinMode(buttonPin, INPUT);**
-}`
+}
+```
 
 I'm trying to substitute the button's input for the Temperature readings as a variable, so this is how I'm trying to do that:
+
 `int sensorState = bme.readTemperature();`
 
 Using an IF statement from the pushbutton code as a starting point, I tried rewriting it to fit the sensor readings, like this:
-`void loop() { 
+
+```cpp
+void loop() { 
     printValues();
     delay(delayTime);
 
@@ -38,13 +43,15 @@ Using an IF statement from the pushbutton code as a starting point, I tried rewr
     // turn LED off:
     //digitalWrite(ledPin, LOW);
   }
-}`
+}
+```
 
 My goal is, if the temperature rises above 27 degrees Celsius, the LED would light up. But I feel like I've messed around with the code a little too much, to the point where it isn't printing the info anymore. The code is apparently verified of any errors, however, so I was able to upload it to the Arduino and everything. So if anyone has any suggestions as to how I can get this LED to respond to the sensor, it would be greatly appreciated.
 
 You can find the entirety of my code below:
 
-`#include <Wire.h>
+```cpp
+#include <Wire.h>
 #include <SPI.h>
 #include <Adafruit_Sensor.h>
 #include <Adafruit_BME280.h>
@@ -132,6 +139,7 @@ void printValues() {
     Serial.println(" %");
 
     Serial.println();
-}`
+}
+```
 
 In terms of the midterm project, I'm still gathering materials; so I honestly haven't been able to touch it yet. But a lot of the things I've ordered online, like EL wire, should be coming in by the end of the day today so I can play around with it a little and get a feel for it. Will keep y'all posted with any further updates!
