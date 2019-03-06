@@ -38,7 +38,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * Keep working on your midterm project! Post construction photos, inspiration, sketches, schematics, code, etc. Describe your progress so far, including where you're getting stuck or critical design decisions you are weighing. **Bring in what you have so far so we can discuss it in class**.
 
 ### Your Homework
-* 
+* Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-5-%7C-Jessica-Garcia) (or at least, a sad attempt at such)
 
 ## Week 4
 ### due 2/26
