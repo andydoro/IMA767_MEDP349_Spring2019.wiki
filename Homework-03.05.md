@@ -50,8 +50,7 @@ void loop() {
 }
 ```
 
-"Theremin":<br>
-[Link to Vimeo](https://vimeo.com/321633054)
+"Theremin": [Link to Vimeo](https://vimeo.com/321633054)
 
 Midterm:<br>
 For the midterm, I've slowly started moving from conceptualizing to gathering materials. I picked up a cheap mason jar to experiment with from Michaels. I decided to shift from stars to leaves, with the idea of projecting a sort of gothic imagery with the LED lights.
