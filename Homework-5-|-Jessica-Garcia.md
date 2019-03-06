@@ -5,6 +5,7 @@ I got the BME280 Sensor working to read the information (temperature, pressure, 
 I've been messing with the code trying to make a hybrid between the pushbutton and the BME280 code, in the sense that the sensor is the input and the LED is the output.
 
 For example, this is the "excerpt" I'm getting from the pushbutton code:
+
 `// constants won't change. They're used here to set pin numbers:
 **const int buttonPin = 8;     // the number of the pushbutton pin**
 const int ledPin =  4;      // the number of the LED pin
