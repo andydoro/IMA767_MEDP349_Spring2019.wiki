@@ -3,7 +3,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ## Week 7
 ### due 3/19
 
-* Finish up work on your midterm project. Be prepared to present your project in class. You can show the project first and then talk about it or the other way around. Be sure to have [good documentation](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). Include sketches, construction photos, a circuit diagram or schematic and code, if any.
+* Finish up work on your midterm project. Be prepared to present your project in class. You can show the project first and then talk about it or the other way around. Be sure to have [good documentation](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). Explain how you came you came to your design and what choices you decided to make. Include sketches, construction photos, a circuit diagram or schematic and code, if any.
 
 ### Your Homework
 * 
