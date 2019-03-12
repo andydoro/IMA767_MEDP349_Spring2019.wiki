@@ -1,5 +1,13 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 7
+### due 3/19
+
+* Finish up work on your midterm project. Be prepared to present your project in class. You can show the project first and then talk about it or the other way around. Be sure to have [good documentation](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). Include sketches, construction photos, a circuit diagram or schematic and code, if any.
+
+### Your Homework
+* 
+
 ## Week 6
 ### due 3/12
 
