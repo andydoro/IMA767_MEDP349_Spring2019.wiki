@@ -37,7 +37,7 @@ void loop()
 
 Midterm:<br>
 <br>
-_**_(Updated Wednesday, March 13, see bottom section)_**_
+_**(Updated Wednesday, March 13, see bottom section)**_
 Admittedly, I don't have any new documentation for the midterm to show at the moment. However, I feel that I have a good sense of where I stand. I need to paint, purchase the microcontroller and its power source and get the code to run the lighting.
 
 I want to get the Adafruit Circut Playground from the MicroCenter within walking distance from my house, which I've double checked is in stock. I think the onboard LEDs will be helpful in what I'm setting out to do. I've also confirmed I have paint, so I know my situation with materials. My delay is honestly related time and money, but I suspect I should be able to take care of both by Friday, leaving me the rest of the weekend and led up Tuesday to build. 
