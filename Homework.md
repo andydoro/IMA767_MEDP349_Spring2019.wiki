@@ -6,7 +6,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * Finish up work on your midterm project. Be prepared to present your project in class. You can show the project first and then talk about it or the other way around. Be sure to [document your work well](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). You'll be graded on both your concept, execution, and presentation- so explain your ideas, how you came you came to your design, and what choices you decided to make. Include sketches, construction photos, a circuit diagram or schematic and code, if any.
 
 ### Your Homework
-* 
+* Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-6-%7C-Jessica-Garcia)
 
 ## Week 6
 ### due 3/12
