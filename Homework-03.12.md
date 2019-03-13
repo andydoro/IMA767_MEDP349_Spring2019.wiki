@@ -36,6 +36,7 @@ void loop()
 "Joystick controlled Servo": [Link to Vimeo](https://vimeo.com/323342873)
 
 Midterm:<br>
+_(Updated Wednesday, March 13, see bottom section)_
 Admittedly, I don't have any new documentation for the midterm to show at the moment. However, I feel that I have a good sense of where I stand. I need to paint, purchase the microcontroller and its power source and get the code to run the lighting.
 
 I want to get the Adafruit Circut Playground from the MicroCenter within walking distance from my house, which I've double checked is in stock. I think the onboard LEDs will be helpful in what I'm setting out to do. I've also confirmed I have paint, so I know my situation with materials. My delay is honestly related time and money, but I suspect I should be able to take care of both by Friday, leaving me the rest of the weekend and led up Tuesday to build. 
@@ -45,4 +46,9 @@ I want to get the Adafruit Circut Playground from the MicroCenter within walking
 
 I don't think the scope of my project is too lofty or difficult to complete by that point. I would have by this point had a better handle on the code, but I still have time to find that.
 
+_**Update: Wednesday, March 13**_
+
+I've begun experimenting with the Circut Playground's functionality by using MakeCode to get a feel for the device virtually. I'm experimenting with having a series of green and white lights, using a sparkle animation to create some movement in the lights versus being static (almost like a candle flickering). This way I can have a sense of what I'm setting out to do when I have the Circut Playground in hand. 
+
+https://makecode.com/_E2TJzp6eT7W3
 
