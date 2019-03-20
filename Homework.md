@@ -39,7 +39,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 
 ### Your Homework
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.19)
-* Johns' [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
+* John's [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
 
 ## Week 6
 ### due 3/12
