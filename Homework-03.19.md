@@ -10,7 +10,7 @@ forever(function () {
 
 **Video documentation of midterm: [Link to Vimeo](https://vimeo.com/XXXXXX)**
 
-**Transcript of video (details on inspiration, design, code, etc.):**
+**Transcript of video (details on inspiration, design, code, etc.):**<br>
 _Hey, this is James. In this video, I am going to take you through my midterm project._<br>
 <br>
 _What I have here is my take on glow in the dark stars. I have a cardboard box here covered in multi-surface paint and adorned with these glittery stars._<br>
