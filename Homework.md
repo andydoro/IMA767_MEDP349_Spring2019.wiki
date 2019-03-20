@@ -42,6 +42,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 ### Your Homework
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.19)
 * John's [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
+* Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-7-Homework)
 
 ## Week 6
 ### due 3/12
