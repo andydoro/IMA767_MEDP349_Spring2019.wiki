@@ -8,8 +8,7 @@ forever(function () {
 })
 ```
 
-**Video documentation of midterm: [Link to Vimeo](https://vimeo.com/XXXXXX)**<br>
-**_to be uploaded within the hour - James, 8:55 pm_**
+**Video documentation of midterm: [Link to Vimeo](https://vimeo.com/325343296)**<br>
 
 **Transcript of video (details on inspiration, design, code, etc.):**<br>
 _Hey, this is James. In this video, I am going to take you through my midterm project._<br>
