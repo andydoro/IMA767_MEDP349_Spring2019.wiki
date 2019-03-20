@@ -29,6 +29,8 @@ FIND: related project ideas. Are there other projects that interrogate a similar
 
 DO: any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
 
+BRING: your Arduino kits to the next class. **There will be a lab portion of the class.**
+
 ### Your Homework
 * 
 
