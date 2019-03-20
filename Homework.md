@@ -23,7 +23,7 @@ Some ways to think of project ideas:
 
 FIND: related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
 
-**Find 3 projects you like and add links to them.** Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/resources.md) for project tutorials, ideas, schematics, code, etc.
+**Find 3 projects you like and add links to them.** Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/resources.md) for project tutorials, ideas, schematics, code, etc. Go [look at some art](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Events)!
 
 **Come to class with an idea or three of what you'd like to do for your final project.** 
 
