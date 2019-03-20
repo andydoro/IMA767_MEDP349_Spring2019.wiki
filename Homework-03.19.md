@@ -17,7 +17,7 @@ _What I have here is my take on glow in the dark stars. I have a cardboard box h
 <br>
 _The top of the box has two-star shapes cut out, allowing light from the inside of the box through._<br>
 <br>
-_Inside the box is the Adafruit Circuit Playground Express, which is providing the light from ten NeoPixels. When it's dark, the light comes through the star shapes and projects those shapes onto a surface, like a ceiling.<br>
+_Inside the box is the Adafruit Circuit Playground Express, which is providing the light from ten NeoPixels. When it's dark, the light comes through the star shapes and projects those shapes onto a surface, like a ceiling._<br>
 <br>
 _The inspiration for this came from the glow in the dark stars a lot of kids have in their room. My brother had these when I was younger but used adhesive to affix them to the ceiling, which I remember being a source of contention. Doing it this way allows for a similar effect that is not permanent, is mobile and could also be adjusted over time with different coding allowing different patterns or color combinations and so on._<br>
 <br>
