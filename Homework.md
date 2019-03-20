@@ -1,5 +1,37 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 8
+### due 4/3
+
+READ: [Physical Computing's Greatest Hits (and Misses)](https://www.tigoe.com/blog/category/physicalcomputing/176/)
+
+Start to consider what you'd like to do for your [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/final.md). Here are [the requirements](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/final.md).
+  
+Some ways to think of project ideas:
+
+* Top Down: Start with a concept. Think about different topics you're interested in. Think about concepts or things you already work with; is there a way to approach them in a new way with the skills you've learned in this class? Think about the effect you want to create, then figure out the technical details of how to achieve this. Your project can be something useful or something useless.     
+  1. Start with the raw idea
+     * What would you make if you could make any physical computing project? If you weren't limited by time/knowledge/resources/etc.?
+
+  2. Pare it down
+     * What's the simplest version of this that you could achieve given your time/technical/material constraints?
+
+  3. Build and adjust
+     * Build with the pared down version as your initial goal. As you make progress, you'll have a better idea of what's working and what isn't, what you'll have to change or take out, what you can add back in from your original idea, etc. Or your project may go in a completely different direction as you go along, which is totally fine! In other words, iterate, refine, and improve.
+     
+* Bottom Up: Find an interesting effect or phenomenon and build a project around that effect. Think about different available sensors and actuators and the possibilities of connecting them in interesting ways. Inputs and outputs are basics of interaction, so think about how you can combine a sensor and an actuator in some interesting combination. Most of the Adafruit products have associated [learn guides](http://learn.adafruit.com/) and examples which show what you can do with that peripheral.
+
+FIND: related project ideas. Are there other projects that interrogate a similar space, or just projects you like? It's often not a bad idea to start off by trying to recreate something- it's a good learning exercise and your project will be different depending on how you decide to execute it. A big advantage of "open source" is that people are invited to improve upon what others have done. Can you do it better? As Tom Igoe writes, the same ideas and themes recur but are executed differently.
+
+**Find 3 projects you like and add links to them.** Find interesting ideas from art and design. Look through the links in [Resources](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/resources.md) for project tutorials, ideas, schematics, code, etc.
+
+**Come to class with an idea or three of what you'd like to do for your final project.** 
+
+DO: any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+
+### Your Homework
+* 
+
 ## Week 7
 ### due 3/19
 
@@ -7,7 +39,6 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 ### Your Homework
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.19)
-* Johns' [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
 
 ## Week 6
 ### due 3/12
