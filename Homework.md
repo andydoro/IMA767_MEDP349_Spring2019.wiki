@@ -7,7 +7,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 
 ### Your Homework
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.19)
-* Johns' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
+* Johns' [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Midterm)
 
 ## Week 6
 ### due 3/12
