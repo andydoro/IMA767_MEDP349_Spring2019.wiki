@@ -1,0 +1,1 @@
+**Video of my midterm with code: [Link to Video](https://www.youtube.com/watch?v=Ri3VANHhgKE&feature=youtu.be)**
