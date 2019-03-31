@@ -60,6 +60,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-03.12)
 * Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-6-%7C-Jessica-Garcia)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-6-Homework)
+*John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Servo-modification)
 
 
 ## Week 5
