@@ -3,7 +3,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 ## Week 10
 ### due 4/9
 
-**Final Project Proposal:** Decide on one idea for your [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/final.md). Post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on May 8. Here are some questions to get you going:
+**Final Project Proposal:** Decide on one idea for your [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/final.md). Post a description of it in a new wiki page and post a link to it below. Be sure to address both conceptual and technical aspects of the project and other projects from which you drew inspiratin. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), and a timeline with goals for each week leading up to final presentations on May 8. Here are some questions to get you going:
 
 * What is it?
 * What does it do?
