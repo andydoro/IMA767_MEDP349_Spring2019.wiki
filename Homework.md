@@ -1,5 +1,22 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+## Week 10
+### due 4/9
+
+**Final Project Proposal:** Decide on one idea for your [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/final.md). Post a description of it in a new wiki page and post a link to it below. Include a list of supplies needed, a system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on May 8. Here are some questions to get you going:
+
+* What is it?
+* What does it do?
+* How do you use it?
+* How does it work?
+* Who is your target audience?
+* Where is this meant to be seen?
+* Why are you interested in it? 
+* Why should other people be interested in it?
+
+### Your Homework
+* 
+
 ## Week 8
 ### due 4/3
 
