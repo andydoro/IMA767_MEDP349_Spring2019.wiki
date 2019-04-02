@@ -97,3 +97,9 @@ Met Breuer, UES
 [New Order: Art and Technology in the Twenty-First Century](https://www.moma.org/calendar/exhibitions/5033)  
 [MOMA](https://www.moma.org/), Midtown
 
+## May
+
+### May 1, 1:30-3pm
+
+iArtmix  
+Hunter TV Studio 
