@@ -2,7 +2,7 @@
 
 I've known for a while that towards the final I'd like on focus on something that generates sound based on user input, which I've said in class and teased in homework. I'm not sure exactly what that looks like, but last class helped me work out some logistical concerns, especially knowing I need to power my speaker if I am going to work with the Circut Playground Express.
 
-Below are some projects that feel are in line with my thinking, either in design or interactivity.
+Below are some projects that feel are in line with my thinking, either in design or interactivity:
 
 Musical Instrument - Microsoft MakeCode for Adafruit Circuit Playground Express: https://www.youtube.com/watch?v=TtiQb0UAIbQ
 
