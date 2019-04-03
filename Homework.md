@@ -50,6 +50,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 
 ### Your Homework
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Ideas-and-Inspiration-Links)
+* James's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.03)
 
 ## Week 7
 ### due 3/19
