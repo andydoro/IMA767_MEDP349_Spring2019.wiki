@@ -49,7 +49,7 @@ DO: any assignments you've missed. Do tutorials that you find interesting. Look 
 BRING: your Arduino kits to the next class. **There will be a lab portion of the class.**
 
 ### Your Homework
-* 
+* John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Ideas-and-Inspiration-Links)
 
 ## Week 7
 ### due 3/19
