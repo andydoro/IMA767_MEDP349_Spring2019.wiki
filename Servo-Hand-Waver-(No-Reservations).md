@@ -1,6 +1,6 @@
 Servo Hand Waver
 
-
+```cpp
 //include the Servo library
 #include <Servo.h>
 
@@ -35,5 +35,5 @@ void loop() {
   // wait for the servo to get there
   delay(15);
 }
-
+```
 https://www.dropbox.com/s/4r0wglycvsxueoz/UNADJUSTEDNONRAW_thumb_2fb9.jpg?dl=0
