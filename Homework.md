@@ -133,6 +133,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * James' [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-02.26)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-4-Homework)
 * Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2.27-Richard-Lu)
+* Cynthia's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Array-with-7-LEDs)
 
 ## Week 3 
 ### due 2/19
