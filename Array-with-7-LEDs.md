@@ -1,3 +1,5 @@
+```cpp
+/*
 Using an array to hold pin numbers in order to iterate over
   the pins in a sequence. Lights multiple LEDs in sequence, then in reverse.
 
@@ -43,6 +45,6 @@ void loop() {
     digitalWrite(ledPins[thisPin], LOW);
   }
 }
-
+```
 
 https://www.dropbox.com/s/xh76oy9udl8qceh/IMG_5973.m4v?dl=0
