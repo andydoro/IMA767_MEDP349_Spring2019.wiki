@@ -15,7 +15,7 @@ You must post assignments to the class homework page on the **preceding Tuesday,
 * Why should other people be interested in it?
 
 ### Your Homework
-* 
+* John's [Final](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Project-(This-will-be-updated-as-I-move-forward-with-my-project))
 
 ## Week 8
 ### due 4/3
