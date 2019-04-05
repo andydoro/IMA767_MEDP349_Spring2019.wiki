@@ -29,3 +29,27 @@ I am interested in it because my mom collects snowglobes and I also love Christm
 **Why should other people be interested in it?**
 
 Other people should be interested in it because people like snow globes and the one I want to make has a theme that people enjoy.
+
+**List of Supplies Needed**
+
+I will need:
+
+A snow globe making kit
+
+A circuit playground express
+
+A 3D printed model
+
+Some water and fake snow or glitter
+
+**Timeline**
+
+First I will purchase the supplies needed and print the 3D model
+
+Then I will build the globe
+
+I will then make the code for my project and test it
+
+After I code I will hook up the circuit playground express to the globe
+
+Finally I will have my completed project
