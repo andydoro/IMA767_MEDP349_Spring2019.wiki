@@ -103,6 +103,10 @@ Met Breuer, UES
 iArtmix  
 Hunter TV Studio 
 
+### May 19, 8pm-3am
+[Solar Punk Interactive Show](https://www.nycresistor.com/2019/03/08/2019-nycresistor-interactive-show/)  
+[NYC Resistor](https://www.nycresistor.com/)
+
 ### May 21-22
 ITP Spring Show  
 Tisch?
