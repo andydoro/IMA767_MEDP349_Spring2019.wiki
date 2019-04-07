@@ -1,7 +1,8 @@
 Hey there, everyone! I'm still trying to get the hang of analogWrite. Specifically, I'm messing with the RGB pin and its controls. I'm trying to have the it alternate/fade through different colors to no avail, being that each of the bulbs would turn on simultaneously rather than at the same time. I turned off the gPin just so I can have a color other than white appear (magenta, as a mix of red and blue).
 
 You can find that code here:
-`int brightness = 0;
+```cpp
+int brightness = 0;
 int fadeAmount = 5;
 
 const int rPin = 9;
@@ -51,7 +52,8 @@ void loop() {
   }
   // wait for 30 milliseconds to see the dimming effect
   delay(30);
-}`
+}
+```
 
 As far as the midterm, I’ve decided to theme my creation around city nightlife. Specifically, I’d like to capture the mysterious, eerie atmosphere that only neon lights and store signs can provide. I also want to integrate some “flickering” lights, if possible, in addition to playing with both front, and backlit signs. I’d also want to throw in some posters to add to the clutter of it all. I’d like to make a diorama-like collage that references or encompasses this theme, but without any specificities. I’m going for a more abstract piece rather than a realistic model.
 
