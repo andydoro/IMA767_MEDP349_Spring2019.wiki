@@ -1,5 +1,24 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
+
+## Week 11
+### due 4/16
+
+**Playtesting:** Bring a mock version of your final project to playtest with your peers. Put together a simple three-dimensional representation of your idea. Use paper, cardboard, fabric and whatever else you can find. Keep it rough and at a low-fidelity to start, and evolve the resolution over time.
+
+Provide a simple set of instructions on how to use the project if necessary. Come prepared with a series of questions to ask your playtesters after they've used your project.
+
+Think of this as a simulation of your final project that exists in the playtester's mind, and you're creating the physical props and environment that will facilitate this simulation. This doesn't have to be a functional prototype, although the closer you can get to the real thing the better. You can fake it using paper or cardboard props or off-the-shelf objects, moving things around by hand and leaving it up to the user's imagination to fill in the blanks, for example. Just make it as close to the actual experience as possible so your playtesters can give you useful feedback. A few examples of how to do this are:
+
+* Make things to scale
+* Have the user use your prototype using the same gestures and movements as if they were using a functional version.
+* Show, don't tell. You can fill in the blanks by narrating the experience but if it's meant to be a visual experience, show. If it's auditory, play sounds. If there is physical feedback, recreate this somehow.
+
+**Be prepared to do a five minute presentation** explaining your concept, inspiration, how it will work technically, etc. Visuals are helpful! **Then we'll do five minutes of paper playtesting**.
+
+### Your Homework
+* 
+
 ## Week 10
 ### due 4/9
 
