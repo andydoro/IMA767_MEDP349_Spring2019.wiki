@@ -97,15 +97,18 @@ Met Breuer, UES
 [New Order: Art and Technology in the Twenty-First Century](https://www.moma.org/calendar/exhibitions/5033)  
 [MOMA](https://www.moma.org/), Midtown
 
+## April
+
+### April 19, 8pm-3am
+[Solar Punk Interactive Show](https://www.nycresistor.com/2019/03/08/2019-nycresistor-interactive-show/)  
+[NYC Resistor](https://www.nycresistor.com/)
+
+
 ## May
 
 ### May 1, 1:30-3pm
 iArtmix  
 Hunter TV Studio 
-
-### May 19, 8pm-3am
-[Solar Punk Interactive Show](https://www.nycresistor.com/2019/03/08/2019-nycresistor-interactive-show/)  
-[NYC Resistor](https://www.nycresistor.com/)
 
 ### May 21-22
 ITP Spring Show  
