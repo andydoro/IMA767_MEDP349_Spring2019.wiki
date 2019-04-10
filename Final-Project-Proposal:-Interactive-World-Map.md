@@ -4,7 +4,7 @@ https://learn.adafruit.com/interactive-map-with-CPX
 <p>What is it?
 Interactive world map that depicts climate change country by country. </p>
 <p>What does it do?
-When you press on a specific country, it will recite the percentage of CO2 and greenhouse gas emissions, renewable energy consumption, poverty headcount ratio and population growth as compared to thirty years ago. It will also mention any relevant environmental legislation passed within this timeframe. </p>
+When you press on a specific country, it will recite the percentage of CO2 and greenhouse gas emissions, renewable energy consumption, air temperature change, poverty headcount ratio and population growth as compared to thirty years ago. It will also mention any relevant environmental legislation passed within this timeframe. </p>
 <p>How do you use it?
 You touch a location on the map to have the data recited. </p>
 <p>How does it work?
@@ -19,7 +19,7 @@ I’m interested in the relationships between geography, climate change, and pov
 Climate change is a significant global issue.</p>
 
 Materials:
-Circuit playground, conductive paint, speakers, alligator clips, USB cable, batteries.
+Circuit playground, paper map, conductive paint, speakers, alligator clips, USB cable, batteries.
 
 Timeline: 
 <p>April 11th -- Gather materials. Gather all data points, recite and record.</p>
