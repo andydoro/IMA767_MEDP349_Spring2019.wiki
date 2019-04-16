@@ -28,7 +28,7 @@ Think of this as a simulation of your final project that exists in the playteste
 **Be prepared to do a five minute presentation** explaining your concept, inspiration, how it will work technically, etc. Visuals are helpful! **Then we'll do five minutes of paper playtesting**.
 
 ### Your Homework
-* 
+* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.09)
 
 ## Week 10
 ### due 4/9
