@@ -111,5 +111,5 @@ iArtmix
 Hunter TV Studio 
 
 ### May 21-22
-ITP Spring Show  
-Tisch?
+[ITP/IMA Spring Show](https://itp.nyu.edu/shows/spring2019/)  
+[Tisch](https://www.google.com/maps?q=721+Broadway,+4th+Floor), Greenwich Village
