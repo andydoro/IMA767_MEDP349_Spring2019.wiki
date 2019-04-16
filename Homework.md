@@ -1,7 +1,7 @@
 You must post assignments to the class homework page on the **preceding Tuesday, 9pm** before class. Bring your work to class each week and be prepared to talk about it. For each week an assignment is late, 10 points will be deducted from its grade. If you are submitting homework late, let me know by email so that I can review your work and give you credit.
 
-# Week 12
-## due 4/30
+## Week 12
+### due 4/30
 
 **User Testing:** Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user testing each project in pairs and providing feedback. Ideally your project will be nearly done by next week so the following week you can focus on fine tuning/finishing touches, **solder** the circuitry, as well as work on [documentation](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. Document any progress in a wiki post- any issues you're having, any changes to your idea, next steps, etc.  Ask for advice on technical issues in the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Spring2019/issues)
 
