@@ -1,6 +1,6 @@
 _I’m currently working on putting something together for play testing tomorrow. Below is a log of my progress and thoughts while putting this together. My plan is to update this throughout tonight until I leave for class tomorrow, keeping something of a real-time log as I work on the final._<br>
 <br>
-# **Final updates/journal entries:**
+**Final updates/journal entries:**
 <br>
 <br>
 **O4.16.2019**
