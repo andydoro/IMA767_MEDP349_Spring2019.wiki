@@ -13,3 +13,32 @@ I started messing with sounds in two apps on my phone I really like: Noise by RO
 <br>
 <br>
 I’m also trying to answer the question of how you paper play test this kind of thing. My though now is to code the board in a basic way (even if it’s just the basic buzzer sounds now) and have alligator clips fixed to some kind of paper keys. I may just put the circuit board inside a cardboard box, run the alligator clips out of the top and have the keys there. I think I should start by focusing on physical design and then sound design.
+<br>
+<br>
+![](https://i.imgur.com/OLTTo5z.jpg)
+_Screenshot of the Animoog-iPhone app interface, with a sound preset I’ve further modified._
+<br>
+<br>
+![](https://i.imgur.com/WnxYA4e.png)
+_Screenshot of the Noise app interface, with the “Digital Bliss” soundpack by the producer Wondagirl loaded. The patch is “Raw Ginger” and it’s been a sound I’ve appreciated/wanted to make use of for a while._
+<br>
+<br>
+**7:41 PM**
+<br>
+<br>
+![](https://i.imgur.com/ZcSXcIh.jpg)
+Trip to the local Micro-Center for more alligator clips and general inspiration.
+<br>
+<br>
+I need to dig a little deeper into what kind of amplifier to drive the external speaker. I realized I’m not well informed enough to purchase anything, so I need to rectify that and get my parts over break.
+<br>
+<br>
+**8:20 PM**
+<br>
+<br>
+![](https://i.imgur.com/SxD0SGT.jpg)
+_Measuring index card to cut keys to relative scale._
+<br>
+<br>
+![](https://i.imgur.com/Z6AHqWi.jpg)
+_"Paper" prototyping._
