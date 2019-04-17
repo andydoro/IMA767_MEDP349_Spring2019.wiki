@@ -63,6 +63,8 @@ I seem to have solved the problem of the alligator clips constantly triggering t
 I’ve spent the last hour (not counting time last night) trying to put together some kind of paper prototype that works with the basic sound/capacitive touch of the CPX and I can’t get anything to work properly.
 <br>
 The best solution I’ve come up for a lo-res mock up is connecting the alligator clips to pennies to use as keys/touch pads, but it’s still incredibly buggy. Tones sometimes play and sustain whenever they want and I’ve noticed touch triggering the wrong tone. The same “pad” can be touched twice with different results. There’s a lot of iron out.
+<br>
+<br>
 ![](https://i.imgur.com/eOyGsQB.jpg)
 <br>
 <br>
