@@ -101,7 +101,11 @@ Met Breuer, UES
 
 ### April 19, 8pm-3am
 [Solar Punk Interactive Show](https://www.nycresistor.com/2019/03/08/2019-nycresistor-interactive-show/)  
-[NYC Resistor](https://www.nycresistor.com/)
+[NYC Resistor](https://www.nycresistor.com/), Boerum Hill
+
+### April 25-26
+[Unfolded Realities](https://www.eventbrite.com/e/unfolded-realities-tickets-60520695028)  
+[Warehouse 623](https://www.instagram.com/warehouse623/), Prospect Heights
 
 
 ## May
