@@ -42,3 +42,9 @@ _Measuring index card to cut keys to relative scale._
 <br>
 ![](https://i.imgur.com/Z6AHqWi.jpg)
 _"Paper" prototyping._
+<br>
+<br>
+**9:57 PM**
+<br>
+<br>
+My box has fallen apart and my code isn't working properly. I'm going to make an issue and see if any outside help can get me to the bottom of things.
