@@ -43,4 +43,5 @@ https://www.bareconductive.com/make/changing-the-mp3s-on-the-micro-sd-card/
 Changing the volume on the Touch Board
 https://www.bareconductive.com/make/changing-the-volume-on-the-touch-board/
 
-![](https://www.dropbox.com/s/jcjp9qkfpxron6e/Interactive%20Photo%20Collage%20Sketch%20%20copy.jpg?dl=0)
+https://www.dropbox.com/s/jcjp9qkfpxron6e/Interactive%20Photo%20Collage%20Sketch%20%20copy.jpg?dl=0
+
