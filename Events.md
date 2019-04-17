@@ -112,7 +112,7 @@ Met Breuer, UES
 
 ### May 1, 1:30-3pm
 iArtmix  
-Hunter TV Studio 
+[Hunter TV Studio (HN436)](http://www.hunter.cuny.edu/facilities/older-projects/broadcast-media-lab), UES
 
 ### May 21-22
 [ITP / IMA Spring Show](https://itp.nyu.edu/shows/spring2019/)  
