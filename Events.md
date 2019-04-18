@@ -107,12 +107,19 @@ Met Breuer, UES
 [Unfolded Realities](https://www.eventbrite.com/e/unfolded-realities-tickets-60520695028)  
 [Warehouse 623](https://www.instagram.com/warehouse623/), Prospect Heights
 
+### April 26, 7-9pm
+[Cybernetics of Sex: Technology, Feminisms, & the Choreography of Culture](https://pioneerworks.org/classes/cybernetics-of-sex/)  
+[Pioneer Works](https://pioneerworks.org/), Red Hook
 
 ## May
 
 ### May 1, 1:30-3pm
 iArtmix  
 [Hunter TV Studio (HN436)](http://www.hunter.cuny.edu/facilities/older-projects/broadcast-media-lab), UES
+
+### May 17, 6pm  
+[IDM Showcase 2019](http://bxmc.poly.edu/idmshow/)  
+[NYU MAGNET](http://magnet.nyu.edu/), Downtown Brooklyn 
 
 ### May 21-22
 [ITP / IMA Spring Show](https://itp.nyu.edu/shows/spring2019/)  
