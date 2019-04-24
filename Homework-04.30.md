@@ -1,4 +1,4 @@
-_Like my previous homework entry, I'm going to use this space to document my ongoing progress towards the final complete with thoughts, demos, sketches, etc. that are relevant to the project.<br>
+_Like my previous homework entry, I'm going to use this space to document my ongoing progress towards the final complete with thoughts, demos, sketches, etc. that are relevant to the project._<br>
 <br>
 **Final updates/journal entries:**
 <br>
@@ -30,7 +30,7 @@ I'm interested in new and novel ways of presenting music. I've been drawing insp
 I hope those who encounter this canvas find enjoyment in this unorthodox presentation of sound and the works I've created on the cassette strips.
 <br>
 <br>
-Other notes:
+_Other notes:_
 <br>
 <br>
 I credit everyone else in the class for making me feel more ambitious about this project. I realized I was playing things a bit safe and after seeing everyone’s midterms and final proposals, I felt like I wasn’t aiming high enough with my idea. Our last class and conversation on randomness also made me want to have a degree of randomness in my project, which comes in the form of human interaction with the canvas. There's no set rule on what to strip to play back first or when or how many times to do so, 
