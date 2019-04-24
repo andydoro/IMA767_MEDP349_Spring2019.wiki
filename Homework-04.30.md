@@ -37,13 +37,13 @@ I credit everyone else in the class for making me feel more ambitious about this
 but there is a finite amount of selections based on the number of strips, etc. The canvas idea stems in part from what's available to me, but also from the painting the sits on the floor under the whiteboard. I think it slowly worked its way into my ideas.
 <br>
 <br>
-_*Sketches*_
+*_Sketches_*
 ![](https://i.imgur.com/CVEwP9r.jpg)
 ![](https://i.imgur.com/ayimR0T.jpg)
 ![](https://i.imgur.com/WI8Uh4X.jpg)
 <br>
 <br>
-_*Photos*_
+*_Photos_*
 ![](https://i.imgur.com/H3r1yim.jpg)
 _Original player from which tapehead was pulled._
 <br>
@@ -57,8 +57,8 @@ _Tapehead connected to a 1/4" audio jack via alligator clips for demoing. The ja
 <br>
 <br>
 ![](https://i.imgur.com/C3MWuCc.jpg)
-_Closer look at tapehead with clips.
+_Closer look at tapehead with clips._
 <br>
 <br>
 ![](https://i.imgur.com/6Hc1U17.jpg)
-_Closer look at amplifier.
+_Closer look at amplifier._
