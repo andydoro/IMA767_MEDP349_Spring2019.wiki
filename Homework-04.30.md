@@ -64,4 +64,4 @@ _Closer look at tapehead with clips._
 _Closer look at amplifier._
 <br>
 <br>
-**[Video] (https://vimeo.com/332128310)** demo of scratchbox functionality using an expired debit card.<br>
+**[Video demo of scratchbox functionality using an expired debit card.](https://vimeo.com/332128310)**<br>
