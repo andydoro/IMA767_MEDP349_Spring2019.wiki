@@ -104,5 +104,4 @@ _...even if it means navigating a 7 year old machine._
 <br>
 ![](https://i.imgur.com/hqHxoVW.jpg)
 ![](https://i.imgur.com/Ag9DNW9.jpg)
-_45 minutes of assorted pieces (approx. 46) of music compiled. The file will be recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape will then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where._
-
+_45 minutes of assorted pieces of music compiled (approx. 46). The file will be recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape will then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where._
