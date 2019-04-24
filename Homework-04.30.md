@@ -94,9 +94,6 @@ _Tapehead soldered onto 1/4" jack. “That’s the part where most people f**k u
 ![](https://i.imgur.com/X5dXNoM.jpg)
 <br>
 <br>
-![](https://i.imgur.com/X5dXNoM.jpg)
-<br>
-<br>
 ![](https://i.imgur.com/SAzT9qA.jpg)
 _Preparing music for the project..._
 <br>
