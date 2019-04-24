@@ -74,6 +74,8 @@ _Closer look at amplifier._
 <br>
 <br>
 One of the wires came off while demoing yesterday, so I knew I would need to soldier at least one back on. I decided to replace all of the old wirings with new 20 gauge wire and complete the soldiering of the tape head to the 1/4” jack. It was tricky with the surface area, but I managed to pull it off and it’s been tested as fully functional.
+<br>
+<br>
 **_Photos_**
 ![](https://i.imgur.com/EEQRC58.jpg)
 <br>
