@@ -64,4 +64,46 @@ _Closer look at tapehead with clips._
 _Closer look at amplifier._
 <br>
 <br>
-**[Video demo of scratchbox functionality using an expired debit card.](https://vimeo.com/332128310)**<br>
+**[Video demo of scratchbox functionality using an expired debit card.](https://vimeo.com/332128310)**
+<br>
+<br>
+**O4.24.2019**
+<br>
+<br>
+**10:30 AM**
+<br>
+<br>
+One of the wires came off while demoing yesterday, so I knew I would need to soldier at least one back on. I decided to replace all of the old wirings with new 20 gauge wire and complete the soldiering of the tape head to the 1/4” jack. It was tricky with the surface area, but I managed to pull it off and it’s been tested as fully functional.
+**_Photos_**
+![](https://i.imgur.com/EEQRC58.jpg)
+<br>
+<br>
+![](https://i.imgur.com/pIQxtfN.jpg)
+<br>
+<br>
+![](https://i.imgur.com/10DTZaU.jpg)
+_Testing new wiring._
+<br>
+<br>
+![](https://i.imgur.com/MlElt9d.jpg)
+_Tapehead soldered onto 1/4" jack. “That’s the part where most people f**k up.” - Sam Ash technician yesterday afternoon._
+<br>
+<br>
+![](https://i.imgur.com/X5dXNoM.jpg)
+<br>
+<br>
+![](https://i.imgur.com/X5dXNoM.jpg)
+<br>
+<br>
+![](https://i.imgur.com/SAzT9qA.jpg)
+_Preparing music for the project..._
+<br>
+<br>
+![](https://i.imgur.com/AKzPS9M.png)
+_...even if it means navigating a 7 year old machine._
+<br>
+<br>
+![](https://i.imgur.com/hqHxoVW.jpg)
+![](https://i.imgur.com/Ag9DNW9.jpg)
+_45 minutes of assorted pieces (approx. 46) of music compiled. The file will be recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape will then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where._
+
