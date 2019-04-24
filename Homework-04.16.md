@@ -71,4 +71,4 @@ The best solution I’ve come up for a lo-res mock up is connecting the alligato
 ![](https://i.imgur.com/eOyGsQB.jpg)
 <br>
 <br>
-**[Video of play testing/trouble](https://vimeo.com/331097144)**<br>
+**[Video of play testing/trouble](https://vimeo.com/332128310)**<br>
