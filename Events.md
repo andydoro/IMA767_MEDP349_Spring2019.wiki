@@ -99,6 +99,10 @@ Met Breuer, UES
 
 ## April
 
+### April 18 - May 11
+[Forging the Gods](https://www.oncanal.nyc/transfer-forgingthegods)  
+[On Canal](https://www.oncanal.nyc/), SoHo  
+
 ### April 19, 8pm-3am
 [Solar Punk Interactive Show](https://www.nycresistor.com/2019/03/08/2019-nycresistor-interactive-show/)  
 [NYC Resistor](https://www.nycresistor.com/), Boerum Hill
