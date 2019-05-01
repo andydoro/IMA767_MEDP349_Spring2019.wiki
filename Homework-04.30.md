@@ -105,3 +105,30 @@ _...even if it means navigating a 7 year old machine._
 ![](https://i.imgur.com/hqHxoVW.jpg)
 ![](https://i.imgur.com/Ag9DNW9.jpg)
 _45 minutes of assorted pieces of music compiled (approx. 46). The file will be recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape will then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where._
+**O5.01.2019**
+<br>
+<br>
+**11:46 AM**
+<br>
+<br>
+Over the past few days, I hit a roadblock. I was able to get the Scratchbox to work using an old, expired debit card. However, I was not able to get a signal from cassette tape. With Prof. Doro's help and some additional reading, I realized I was so gung-ho about getting the tape head soldiered to the audio jack that I overlooked the fact that a cassette signal is weak (weaker than a debit card, apparently!) and I need pre-amplification to boost the signal. At the moment, I'm looking into solutions for this problem.
+<br>
+<br>
+The temporary one is using the Scratchbox into a passive Direct Box into an audio interface with phantom power (+48v). 
+<br>
+<br>
+**4:08 pm**
+<br>
+<br>
+I spent the afternoon attempting to re-solder the connections from the tape head to the jack to get a little extra length which would fit better in some kind of housing. That was a mistake in not leaving well enough alone and I spent upwards of 2 hours reconnecting what was already connected, except worse. It's functional, but now I'm worried about how long. And I don't have a housing that works yet.
+<br>
+<br>
+I dumped the music to cassette and then affixed the strips to a canvas using a glue stick. With the Scratchbox and the phantom power, I was able to get sound, but not discernable music. It's similar to the sound on the old debit card. I wasn't able to film a video because my hands weren't free, but there is audio below and I can demonstrate in class tonight. The noise on the track is from my hand touching the tape head (I'd advise NOT wearing headphones for this one). 
+<br>
+<br>
+**[Listen to an audio sample on SoundCloud](https://soundcloud.com/jameskeoghmusic/scratchbox-test/s-0j59i)**
+<br>
+<br>
+**_Photos_**
+![](https://i.imgur.com/s7djK1S.jpg)
+![](https://i.imgur.com/SeSONiQ.jpg)
