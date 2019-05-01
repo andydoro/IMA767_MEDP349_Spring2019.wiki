@@ -118,7 +118,7 @@ Met Breuer, UES
 ## May
 
 ### May 1, 1:30-3pm
-iArtmix  
+[iArtmix](https://fm.hunter.cuny.edu/iartmix-art-sound-tech-4/)  
 [Hunter TV Studio (HN436)](http://www.hunter.cuny.edu/facilities/older-projects/broadcast-media-lab), UES
 
 ### May 17, 6pm  
