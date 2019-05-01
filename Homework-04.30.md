@@ -1,4 +1,4 @@
-_Like my previous homework entry, I'm going to use this space to document my ongoing progress towards the final complete with thoughts, demos, sketches, etc. that are relevant to the project._<br>
+_Below is an journal of final project updates from 04.23 to 05.01._<br>
 <br>
 **Final updates/journal entries:**
 <br>
@@ -105,6 +105,8 @@ _...even if it means navigating a 7 year old machine._
 ![](https://i.imgur.com/hqHxoVW.jpg)
 ![](https://i.imgur.com/Ag9DNW9.jpg)
 _45 minutes of assorted pieces of music compiled (approx. 46). The file will be recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape will then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where._
+<br>
+<br>
 **O5.01.2019**
 <br>
 <br>
