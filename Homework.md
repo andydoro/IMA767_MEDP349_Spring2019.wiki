@@ -21,7 +21,6 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 ### Your Homework
 * James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.30)
 * John's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Project-Updates)
-* Nahee's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final-plan)
 
 ## Week 11
 ### due 4/16
@@ -43,6 +42,7 @@ Think of this as a simulation of your final project that exists in the playteste
 * Cynthia's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Interactive-BLues-Photographic-Video-Collage-with-Motion-Sensor-Octolively-Blue-LEDs-and-Midi-Piano)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-11-Homework)
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Prototype)
+* Nahee's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final-plan)
 
 ## Week 10
 ### due 4/9
