@@ -1,0 +1,3 @@
+![](https://s3.ap-northeast-2.amazonaws.com/lapses/naheeimages/diagram.jpg)
+
+I want to create this system. One side of this is implemented with Unity and Web API - letting user choose desired 3d breast shape in the environment i created and then send the data of chosen one via REST API to the raspberry PI powered augmented boobs. So the other side of this will be built with raspberry Pi and 2 LCD monitor - on this side, the boobs collected from the 3d world will be displayed. 
