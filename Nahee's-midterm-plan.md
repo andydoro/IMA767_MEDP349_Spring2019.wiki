@@ -1,1 +1,1 @@
-![](https://s3.ap-northeast-2.amazonaws.com/lapses/naheeimages/midtermplan.png)
+![](https://s3.ap-northeast-2.amazonaws.com/lapses/naheeimages/midtermplans.png)
