@@ -121,6 +121,10 @@ Met Breuer, UES
 [iArtmix](https://fm.hunter.cuny.edu/iartmix-art-sound-tech-4/)  
 [Hunter TV Studio (HN436)](http://www.hunter.cuny.edu/facilities/older-projects/broadcast-media-lab), UES
 
+### May 16, 7-9pm  
+[IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
+[The Flea](http://theflea.org/), Tribeca 
+
 ### May 17, 6pm  
 [IDM Showcase 2019](http://bxmc.poly.edu/idmshow/)  
 [NYU MAGNET](http://magnet.nyu.edu/), Downtown Brooklyn 
