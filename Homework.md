@@ -9,6 +9,27 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 * Smartphone: [www.hunter.cuny.edu/mobilete](http://www.hunter.cuny.edu/mobilete)
 * Computer: [www.hunter.cuny.edu/te](http://www.hunter.cuny.edu/te)
 
+## Week 13
+### due 5/8
+
+DO:
+ * Finish your final project!
+ * Document your final project!
+   * This post should be more polished than your typical homework post and follow the [Documentation Guidelines](https://github.com/andydoro/IMA767_MEDP349_Spring2019/blob/master/documentation.md). This means it should include:
+     * code (well-commented)
+     * circuit diagrams
+     * system / technical diagrams
+     * a written explanation of why you created your project and your thoughts about it (a few paragraphs at least)
+     * video of your project working
+     * photos of your design process
+     * inspirations and related works
+  * Add a link to your final documentation post below.
+    * Show us your final project!
+    * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
+
+### Your Final Project Documentation
+* 
+
 ## Week 12
 ### due 4/30
 
