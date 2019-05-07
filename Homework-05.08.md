@@ -108,6 +108,11 @@ _Preparing music for the cassette tape in an old version of Reason on an old Win
 ![](https://i.imgur.com/hqHxoVW.jpg)
 ![](https://i.imgur.com/Ag9DNW9.jpg)
 _45 minutes of assorted pieces of music compiled (approx. 46). The file was recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape was then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/s7djK1S.jpg)
+![](https://i.imgur.com/SeSONiQ.jpg)
+_The original canvas being prepared (05.01.2019)_
 **Videos**
 <br>
 <br>
