@@ -28,7 +28,7 @@ DO:
     * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
 
 ### Your Final Project Documentation
-* * James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-05.08)(in progress) 
+* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-05.08) (in progress) 
 
 ## Week 12
 ### due 4/30
@@ -40,7 +40,7 @@ DO:
 * Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos / documentation / tutorials. If you build any prototypes, include code, photos, video, etc. I recommend working on each component separately, making sure you have them working, then combining them together. What have you got working? What are you having trouble getting to work? Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Spring2019/issues) to ask for advice.
  
 ### Your Homework
-* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.30)
+* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.30) (in progress)
 * John's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Project-Updates)
 * Nahee's [Homework - updating...](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final-proto)
 ## Week 11
