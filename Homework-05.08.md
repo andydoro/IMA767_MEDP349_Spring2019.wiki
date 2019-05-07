@@ -94,7 +94,7 @@ _Tapehead soldered onto 1/4" jack, version 1 (this would later be redone for lon
 ![](https://i.imgur.com/X5dXNoM.jpg)
 <br>
 <br>
-_Another view of the soldered Scratchbox (04.24.2019)
+_Another view of the soldered Scratchbox (04.24.2019)_
 <br>
 <br>
 ![](https://i.imgur.com/SAzT9qA.jpg)
@@ -113,6 +113,8 @@ _45 minutes of assorted pieces of music compiled (approx. 46). The file was reco
 ![](https://i.imgur.com/s7djK1S.jpg)
 ![](https://i.imgur.com/SeSONiQ.jpg)
 _The original canvas being prepared (05.01.2019)_
+<br>
+<br>
 **Videos**
 <br>
 <br>
