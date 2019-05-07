@@ -75,6 +75,22 @@ _Closer look at tapehead with clips (04.23.2019)_
 _Closer look at amplifier (04.23.2019)_
 <br>
 <br>
+![](https://i.imgur.com/EEQRC58.jpg)
+_One of the original wires disconnected from the tape head, requiring new connections (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/pIQxtfN.jpg)
+_Cutting new wiring (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/10DTZaU.jpg)
+_Testing new wiring (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/MlElt9d.jpg)
+_Tapehead soldered onto 1/4" jack, version 1 (this would later be redone for longer length) (04.24.2019)_
+<br>
+<br>
 **Videos**
 <br>
 <br>
