@@ -36,6 +36,6 @@ There is also the workaround for the preamp, detailed above in the _How Does It 
 The biggest upset is that I thought the sounds on the cassette tape would be more discernable as distinct sounds, but this did not happen. My first canvas had tape glued directly to a fabric canvas. When part of the tape came loose but still had tension, the sound changed into something slightly more distinct. 
 <br>
 <br>
-I tried to create a second canvas using only tension, stretching the tape across a frame with the fabric removed and taping it down in the back. While the sound was slightly different, it never quite achieved the full audibility of what was actually on the tape that I wanted. I still don't know how to achieve this.
+I tried to create a second canvas using only tension, stretching the tape across a frame with the fabric removed and taping it down in the back. While the sound was slightly different, it never quite achieved the full audibility of what was actually on the tape that I wanted. I still don't know how to achieve this. The second canvas was also completed quickly to make the final deadline. The frame, in the future, should be sanded and painted.
 <br>
 <br>
