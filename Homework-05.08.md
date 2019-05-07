@@ -3,8 +3,8 @@ _The documentation below details the functionality of my final project, along wi
 ## The Final Product
 * What is it? What does it do?
 <br>
-_(Below is a modified description of the project, first written April 23, 2019, but updated to reflect recent changes.)_
 <br>
+_(Below is a modified description of the project, first written April 23, 2019, but updated to reflect recent changes.)_<br>
 
 
   * How does it work?
