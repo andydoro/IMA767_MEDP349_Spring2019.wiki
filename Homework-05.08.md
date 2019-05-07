@@ -92,8 +92,6 @@ _Tapehead soldered onto 1/4" jack, version 1 (this would later be redone for lon
 <br>
 <br>
 ![](https://i.imgur.com/X5dXNoM.jpg)
-<br>
-<br>
 _Another view of the soldered Scratchbox (04.24.2019)_
 <br>
 <br>
@@ -124,7 +122,7 @@ _The second canvas being prepared (05.06.2019)_
 ![](https://i.imgur.com/aNM4GGa.jpg)
 ![](https://i.imgur.com/ux7ZNqH.jpg)
 ![](https://i.imgur.com/r0SJbbP.jpg)
-_Setup of the current Scratchbox design, featuring a thumbpick and a cut up guitar pick glued to either side of the tape head (05.06.2019)
+_Setup of the current Scratchbox design, featuring a thumbpick and a cut up guitar pick glued to either side of the tape head (05.06.2019)_
 <br>
 <br>
 ![](https://i.imgur.com/rmfrvN7.jpg)
