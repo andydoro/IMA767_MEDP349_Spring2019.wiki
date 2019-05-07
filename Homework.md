@@ -40,7 +40,7 @@ DO:
 * Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos / documentation / tutorials. If you build any prototypes, include code, photos, video, etc. I recommend working on each component separately, making sure you have them working, then combining them together. What have you got working? What are you having trouble getting to work? Are you getting stuck on a technical issue or design question? Use the [Issues section](https://github.com/andydoro/IMA767_MEDP349_Spring2019/issues) to ask for advice.
  
 ### Your Homework
-* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.30) (in progress)
+* James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.30)
 * John's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final-Project-Updates)
 * Nahee's [Homework - updating...](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final-proto)
 ## Week 11
