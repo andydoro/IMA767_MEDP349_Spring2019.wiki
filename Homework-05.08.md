@@ -57,3 +57,25 @@ I tried to create a second canvas using only tension, stretching the tape across
 _Sketches of the original design and notes (04.23.2019)._
 <br>
 <br>
+![](https://i.imgur.com/H3r1yim.jpg)
+_Original player from which tapehead was pulled (04.23.2019)_
+<br>
+<br>
+![](https://i.imgur.com/kv2BKyx.jpg)
+_Tapehead removed from deck (04.23.2019)_
+<br>
+<br>
+![](https://i.imgur.com/fyrNCuT.jpg)
+_Tapehead connected to a 1/4" audio jack via alligator clips for demoing. The jack is connected to a small amplifier via an instrument cable (04.23.2019)_
+<br>
+<br>
+![](https://i.imgur.com/C3MWuCc.jpg)
+_Closer look at tapehead with clips (04.23.2019)_
+<br>
+<br>
+![](https://i.imgur.com/6Hc1U17.jpg)
+_Closer look at amplifier (04.23.2019)_
+<br>
+<br>
+**Videos**
+**[Video demo of early scratchbox functionality using an expired debit card (04.23.2019).](https://vimeo.com/332128310)**
