@@ -27,6 +27,10 @@ The Scratchbox works by running out from the 1/4" audio jack over an instrument 
 **What didn't work well? What you would do differently?:**
 <br>
 <br>
-I encountered some issues in my Scratchbox design. My drill's chuck key is missing, meaning I was not able to change drill bits and get through an Altoids box. Instead, the wiring is currently exposed, but I have glued plastic guitar picks to either side of the tape head, allowing the user to precisely hold the tape head and move it without introducing the same kind of noise produced with human skin making direct contact with the head.
+I encountered some issues in my Scratchbox design. My drill's chuck key is missing, meaning I was not able to change drill bits and get through an Altoids box. Instead, the wiring is currently exposed, but I have glued plastic guitar picks to either side of the tape head, allowing the user to precisely hold the tape head and move it without introducing the same kind of noise produced with human skin making direct contact with the head. I tried a few different housings for the Scratchbox, but I was ultimately unsatisfied with all of them. Ideally, any future version would be enclosed. 
+<br>
+<br>
+
+There is also the workaround for the preamp, detailed above in the _How Does It Work?_ section. The setup is cumbersome and especially limiting in my use of Pro Tools. I only have this set up as a result of my previous time in a band and engineering but isn't feasible for an average user. I should have either built a preamp in between the tape head and the 1/4" jack in the Scratchbox or had a dedicated preamp or active DI. By the time I understood the issue, I could not either that both a) fit my needs and b) was not unreasonably expensive at this time.
 <br>
 <br>
