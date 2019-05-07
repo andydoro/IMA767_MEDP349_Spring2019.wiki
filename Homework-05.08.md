@@ -28,6 +28,8 @@ The Scratchbox works by running out from the 1/4" audio jack over an instrument 
 <br>
 <br>
 More details are below in the _What didn't work well? What you would do differently?_ section, but the Scratchbox should have permanent housing. The second canvas would be sanded and painted. Finally, having a dedicated preamp and improving the interaction between tape head and cassette tape would be ideal.
+<br>
+<br>
 **What didn't work well? What you would do differently?:**
 <br>
 <br>
