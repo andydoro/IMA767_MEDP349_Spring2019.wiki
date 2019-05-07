@@ -48,6 +48,7 @@ I tried to create a second canvas using only tension, stretching the tape across
 <br>
 **Photographs**
 <br>
+<br>
 ![](https://i.imgur.com/CVEwP9r.jpg)
 ![](https://i.imgur.com/ayimR0T.jpg)
 ![](https://i.imgur.com/WI8Uh4X.jpg)
