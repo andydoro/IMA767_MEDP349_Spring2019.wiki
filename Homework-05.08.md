@@ -3,9 +3,9 @@ _The documentation below details the functionality of my final project, along wi
 <br>
 ## The Final Product
 * What is it? What does it do?
-_Below is a modified description of the project, first written April 23, 2019, but updated to reflect recent changes._<br>
 <br>
 <br>
+My final interactive 12” x 12” canvas frame covered in strips of a cassette tape with recordings of different unfinished/incomplete compositions of mine. The audio on these cassette strips is played back using a “scratch box,” essentially a tape playback head soldiered onto a 1/4” audio jack. When the tape head moves across the cassette tape, a sound generates, not dissimilar to DJ turntable scratching. 
 
 
   * How does it work?
