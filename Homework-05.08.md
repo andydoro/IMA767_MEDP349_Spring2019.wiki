@@ -54,7 +54,7 @@ I tried to create a second canvas using only tension, stretching the tape across
 ![](https://i.imgur.com/WI8Uh4X.jpg)
 <br>
 <br>
-_Sketches of the original design and notes (04.23.2019)._
+_Sketches of the original design and notes (04.23.2019)_
 <br>
 <br>
 ![](https://i.imgur.com/H3r1yim.jpg)
@@ -78,4 +78,4 @@ _Closer look at amplifier (04.23.2019)_
 <br>
 <br>
 **Videos**
-**[Video demo of early scratchbox functionality using an expired debit card (04.23.2019).](https://vimeo.com/332128310)**
+**[Video demo of early scratchbox functionality using an expired debit card (04.23.2019)](https://vimeo.com/332128310)**
