@@ -28,7 +28,7 @@ DO:
     * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
 
 ### Your Final Project Documentation
-* 
+* * James's [Homework](in progress) (https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-05.08)
 
 ## Week 12
 ### due 4/30
