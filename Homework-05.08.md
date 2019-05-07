@@ -91,7 +91,30 @@ _Testing new wiring (04.24.2019)_
 _Tapehead soldered onto 1/4" jack, version 1 (this would later be redone for longer length) (04.24.2019)_
 <br>
 <br>
+![](https://i.imgur.com/X5dXNoM.jpg)
+<br>
+<br>
+_Another view of the soldered Scratchbox (04.24.2019)
+<br>
+<br>
+![](https://i.imgur.com/SAzT9qA.jpg)
+_Preparing music for the cassette tape in Pro Tools (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/AKzPS9M.png)
+_Preparing music for the cassette tape in an old version of Reason on an old Windows machine (04.24.2019)_
+<br>
+<br>
+![](https://i.imgur.com/hqHxoVW.jpg)
+![](https://i.imgur.com/Ag9DNW9.jpg)
+_45 minutes of assorted pieces of music compiled (approx. 46). The file was recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape was then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where (04.24.2019)_
 **Videos**
 <br>
 <br>
 **[Video demo of early scratchbox functionality using an expired debit card (04.23.2019)](https://vimeo.com/332128310)**
+<br>
+<br>
+**Audio**
+<br>
+<br>
+**[An audio sample on SoundCloud of the Scratchbox/canvas functionality (05.01.2019)](https://soundcloud.com/jameskeoghmusic/scratchbox-test/s-0j59i)**
