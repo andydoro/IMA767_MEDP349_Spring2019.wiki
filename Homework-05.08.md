@@ -24,6 +24,7 @@ As stated above, the tape head generates sound by being moved across a cassette 
 The Scratchbox works by running out from the 1/4" audio jack over an instrument cable into a passive (read: no power) Direct Box (or DI). The DI runs XLR out into an audio interface, set at an instrument level signal with phantom power on (+48v), emulating an active DI. This setup is a workaround for a weak cassette single and a lack of a proper pre-amp, also detailed below in the _What didn't work well? What you would do differently?_ section. Despite this roundabout process, the setup allows me to apply digital signal processing to the sound in Pro Tools, adding reverb, delay, compression, etc.
 <br>
 <br>
+The cassette tape itself is on a 12" x 12" canvas. I made two versions of this canvas, for reasons outlined below in the _What didn't work well? What you would do differently?_ section. The first features the tape glued down to the fabric, using a simple glue stick, with Scotch tape on the back to reinforce the tension of the tape. The second has the fabric (and the glue) removed, only holding the tape in place and creating tension with Scotch tape on the back of the canvas.
 **What still needs to be done?:**
 <br>
 <br>
