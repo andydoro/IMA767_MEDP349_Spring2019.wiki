@@ -115,6 +115,22 @@ _45 minutes of assorted pieces of music compiled (approx. 46). The file was reco
 _The original canvas being prepared (05.01.2019)_
 <br>
 <br>
+![](https://i.imgur.com/zXSWGG3.jpg)
+![](https://i.imgur.com/q8jLuxx.jpg)
+_The second canvas being prepared (05.06.2019)_
+<br>
+<br>
+![](https://i.imgur.com/qH89x0F.jpg)
+![](https://i.imgur.com/aNM4GGa.jpg)
+![](https://i.imgur.com/ux7ZNqH.jpg)
+![](https://i.imgur.com/r0SJbbP.jpg)
+_Setup of the current Scratchbox design, featuring a thumbpick and a cut up guitar pick glued to either side of the tape head (05.06.2019)
+<br>
+<br>
+![](https://i.imgur.com/rmfrvN7.jpg)
+_Sketch of the current setup of the canvas, Scratchbox and connections (05.06.2019)_
+<br>
+<br>
 **Videos**
 <br>
 <br>
