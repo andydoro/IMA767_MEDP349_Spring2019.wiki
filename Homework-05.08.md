@@ -33,3 +33,9 @@ I encountered some issues in my Scratchbox design. My drill's chuck key is missi
 There is also the workaround for the preamp, detailed above in the _How Does It Work?_ section. The setup is cumbersome and especially limiting in my use of Pro Tools. I only have this set up as a result of my previous time in a band and engineering but isn't feasible for an average user. I should have either built a preamp in between the tape head and the 1/4" jack in the Scratchbox or had a dedicated preamp or active DI. By the time I understood the issue, I could not either that both a) fit my needs and b) was not unreasonably expensive at this time.
 <br>
 <br>
+The biggest upset is that I thought the sounds on the cassette tape would be more discernable as distinct sounds, but this did not happen. My first canvas had tape glued directly to a fabric canvas. When part of the tape came loose but still had tension, the sound changed into something slightly more distinct. 
+<br>
+<br>
+I tried to create a second canvas using only tension, stretching the tape across a frame with the fabric removed and taping it down in the back. While the sound was slightly different, it never quite achieved the full audibility of what was actually on the tape that I wanted. I still don't know how to achieve this.
+<br>
+<br>
