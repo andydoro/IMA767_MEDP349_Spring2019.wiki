@@ -1,4 +1,4 @@
-_The documentation below details the functionality of my final project, along with inspirations that shaped it and the steps taken to arrive at this state. In addition to the documentation below, I've detailed some of the development of this project across the homework from April 9th to April 30th, located on this wiki._<br>
+_The documentation below details the functionality of my final project, along with inspirations that shaped it and the steps taken to arrive at this state. In addition to the documentation below, I've detailed some of the development of this project across the homework from April 9th to April 30th, located on this wiki. Some of the material here repeats previous updates. Sketches, photographs, audio and video examples, etc. are located below the text._<br>
 <br>
 **What is it? What does it do?:**
 <br>
@@ -44,5 +44,12 @@ The biggest upset is that I thought the sounds on the cassette tape would be mor
 <br>
 <br>
 I tried to create a second canvas using only tension, stretching the tape across a frame with the fabric removed and taping it down in the back. While the sound was slightly different, it never quite achieved the full audibility of what was actually on the tape that I wanted. I still don't know how to achieve this. The second canvas was also completed quickly to make the final deadline. The frame, in the future, should be sanded and painted.
+<br>
+<br>
+**Photographs**
+![](https://i.imgur.com/CVEwP9r.jpg)
+![](https://i.imgur.com/ayimR0T.jpg)
+![](https://i.imgur.com/WI8Uh4X.jpg)
+_Sketches of the original design (04.23.2019)._
 <br>
 <br>
