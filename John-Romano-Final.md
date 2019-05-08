@@ -1,3 +1,23 @@
+What is it? What does it do?: 
+
+My final project is an interactive snowglobe. When you shake the snowglobe a song plays and lights flash to the beat of the song.
+
+My target audience is people who are interested in collecting snowglobes and are fans of the TV show Game of Thrones 
+
+I drew inspiration from this: https://www.youtube.com/watch?v=sYFIDvd1HEE
+
+How does it work?: 
+
+It works with a circuit playground express and a wireless battery. I constructed the code on Make Code and designed it so that when you shake the globe the magic beings. 
+
+What worked well? 
+
+The code worked well at first. It was loud and sounded great. The lights are bright and the shake function worked amazingly. However, for some odd reason, the sound on the circuit playground is very low and I didn't change anything to my code. The battery is charged and I even tried two different circuit playgrounds. 
+
+What didn't work well? What you would do differently?: 
+
+Honestly, the most annoying part was dealing with glue and water. I had to buy another globe because I bought some snow for snowglobes but the snow got sticky and messed up the first globe. I went with buying glitter the second time and distilled water. Also the first time I glued the centerpiece it fell off so that was a nightmare. I also had to glue the bottom of the globe to prevent water from leaking. 
+
 ```cpp
 input.onGesture(Gesture.Shake, function () {
     light.setBrightness(255)
