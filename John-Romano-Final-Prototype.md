@@ -5,5 +5,8 @@ Here are a few pictures and a link to the video of how it works. For now, I will
 ![](https://i.postimg.cc/Kz46vNNC/CPE.jpg)
 ![](https://i.postimg.cc/CMq2Pd6C/Wireless-Batt.jpg)
 ![](https://i.postimg.cc/wBrWFdXb/Snow-Globe.jpg)
+![](https://i.postimg.cc/ZRNQtVsj/Screen-Shot-2019-05-07-at-10-47-20-PM.png)
+![](https://i.postimg.cc/KjyHZBdb/Screen-Shot-2019-05-07-at-10-47-28-PM.png)
+![](https://i.postimg.cc/Fzgn114L/Screen-Shot-2019-05-07-at-10-47-36-PM.png)
 
 [Video link](https://www.youtube.com/watch?v=DoTabYSKYaw)
