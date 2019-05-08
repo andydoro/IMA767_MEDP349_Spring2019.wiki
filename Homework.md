@@ -29,7 +29,7 @@ DO:
 
 ### Your Final Project Documentation
 * James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-05.08)
-* Johns's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final) (in progress) 
+* Johns's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final) 
 
 ## Week 12
 ### due 4/30
