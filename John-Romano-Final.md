@@ -26,7 +26,7 @@ Some photos
 
 Videos
 
-[Video link](https://www.youtube.com/watch?v=DoTabYSKYaw)
+[Shake Function](https://www.youtube.com/watch?v=DoTabYSKYaw)
 
 Code
 
