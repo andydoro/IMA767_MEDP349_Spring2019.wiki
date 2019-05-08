@@ -108,6 +108,11 @@ _Preparing music for the cassette tape in an old version of Reason on an old Win
 _45 minutes of assorted pieces of music compiled (approx. 46). The file was recorded onto a 45 minute side of tape and the repeated on the B side. The cassette tape was then be cut at random and affixed to the canvas, with the intent of not knowing what bits and pieces will end up where (04.24.2019)_
 <br>
 <br>
+![](https://i.imgur.com/XbhhcTD.jpg)
+![](https://i.imgur.com/UcDrhRn.jpg)
+_Transfering music to cassette. This was an initial attempt that went unused, as the PocketStudio yeiled undeserable results for this project (04.25.2019)_
+<br>
+<br>
 ![](https://i.imgur.com/s7djK1S.jpg)
 ![](https://i.imgur.com/SeSONiQ.jpg)
 _The original canvas being prepared (05.01.2019)_
@@ -125,8 +130,18 @@ _The second canvas being prepared (05.06.2019)_
 _Setup of the current Scratchbox design, featuring a thumbpick and a cut up guitar pick glued to either side of the tape head (05.06.2019)_
 <br>
 <br>
+![](https://i.imgur.com/G38LNTH.jpg)
+_Unused Scratchbox housings (05.07.2019)_
+<br>
+<br>
 ![](https://i.imgur.com/rmfrvN7.jpg)
-_Sketch of the current setup of the canvas, Scratchbox and connections (05.06.2019)_
+_Sketch of the current setup of the canvas, Scratchbox and connections (05.07.2019)_
+<br>
+<br>
+![](https://i.imgur.com/9cAe44y.jpg)
+![](https://i.imgur.com/fUiJsTB.jpg)
+![](https://i.imgur.com/yHB55If.jpg)
+_Photos of the cassette deck that was used for the transfer (05.07.2019)_
 <br>
 <br>
 **Videos**
