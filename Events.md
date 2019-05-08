@@ -125,13 +125,13 @@ Met Breuer, UES
 [IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
 [The Flea](http://theflea.org/), Tribeca 
 
-### May 17-18
-[IMA MFA Thesis Show](https://www.facebook.com/events/332343704095768/)  
-[Hunter Lang Auditorium](http://www.hunter.cuny.edu/theatre/facilities/performance-spaces), UES 
-
 ### May 17, 6pm  
 [IDM Showcase 2019](http://bxmc.poly.edu/idmshow/)  
 [NYU MAGNET](http://magnet.nyu.edu/), Downtown Brooklyn 
+
+### May 17-18
+[IMA MFA Thesis Show](https://www.facebook.com/events/332343704095768/)  
+[Hunter Lang Auditorium](http://www.hunter.cuny.edu/theatre/facilities/performance-spaces), UES 
 
 ### May 21-22
 [ITP / IMA Spring Show](https://itp.nyu.edu/shows/spring2019/)  
