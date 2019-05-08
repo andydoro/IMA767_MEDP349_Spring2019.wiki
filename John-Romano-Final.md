@@ -23,6 +23,8 @@ Some photos
 ![](https://i.postimg.cc/Kz46vNNC/CPE.jpg)
 ![](https://i.postimg.cc/CMq2Pd6C/Wireless-Batt.jpg)
 ![](https://i.postimg.cc/wBrWFdXb/Snow-Globe.jpg)
+![](https://i.postimg.cc/kGpw2SHD/Screen-Shot-2019-05-07-at-11-11-45-PM.png)
+![](https://i.postimg.cc/BZYm7Wvs/Screen-Shot-2019-05-07-at-11-11-55-PM.png)
 
 Videos
 
