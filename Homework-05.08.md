@@ -31,6 +31,12 @@ The cassette tape itself is on a 12" x 12" canvas. I made two versions of this c
 More details are below in the _What didn't work well? What you would do differently?_ section, but the Scratchbox should have permanent housing. The second canvas would be sanded and painted. Finally, having a dedicated preamp and improving the interaction between tape head and cassette tape would be ideal.
 <br>
 <br>
+**What worked well?**
+<br>
+<br>
+The general functionality of tape head meets canvas I thought was effective. There's a tactile nature to playing with the device that I was hoping to achieve, which I think I did. Despite the setbacks that I outlined below, there are some nice sounds created when using this in tandem with effects like delay, reverb, and distortion. It works well as a sound design tool.
+<br>
+<br>
 **What didn't work well? What you would do differently?:**
 <br>
 <br>
@@ -44,6 +50,12 @@ The biggest upset is that I thought the sounds on the cassette tape would be mor
 <br>
 <br>
 I tried to create a second canvas using only tension, stretching the tape across a frame with the fabric removed and taping it down in the back. While the sound was slightly different, it never quite achieved the full audibility of what was actually on the tape that I wanted. I still don't know how to achieve this. The second canvas was also completed quickly to make the final deadline. The frame, in the future, should be sanded and painted.
+<br>
+<br>
+**Future directions**
+<br>
+<br>
+I would love to see the device streamlined, with greater functionality, fixing the issues outlined above. I feel these fixes would make the project more mobile. ::vtol::'s project utilized a Bluetooth system with a loudspeaker, which would be a nice kind of addition to this project.  Connectivity to other microcontrollers to store, manipulate, and playback sound would be something I'd explore if moving the project into next steps.
 <br>
 <br>
 **Photographs**
@@ -148,6 +160,12 @@ _Photos of the cassette deck that was used for the transfer (05.07.2019)_
 <br>
 <br>
 **[Video demo of early scratchbox functionality using an expired debit card (04.23.2019)](https://vimeo.com/332128310)**
+<br>
+<br>
+**[Video demo of current Scratchbox configuration with second canvas (05.07.2019)](https://vimeo.com/334805456)**
+<br>
+<br>
+**[Video demo of current Scratchbox configuration with original canvas (05.07.2019)](https://vimeo.com/334805538)**
 <br>
 <br>
 **Audio**
