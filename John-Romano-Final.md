@@ -18,6 +18,18 @@ What didn't work well? What you would do differently?:
 
 Honestly, the most annoying part was dealing with glue and water. I had to buy another globe because I bought some snow for snowglobes but the snow got sticky and messed up the first globe. I went with buying glitter the second time and distilled water. Also the first time I glued the centerpiece it fell off so that was a nightmare. I also had to glue the bottom of the globe to prevent water from leaking. 
 
+Some photos
+
+![](https://i.postimg.cc/Kz46vNNC/CPE.jpg)
+![](https://i.postimg.cc/CMq2Pd6C/Wireless-Batt.jpg)
+![](https://i.postimg.cc/wBrWFdXb/Snow-Globe.jpg)
+
+Videos
+
+[Video link](https://www.youtube.com/watch?v=DoTabYSKYaw)
+
+Code
+
 ```cpp
 input.onGesture(Gesture.Shake, function () {
     light.setBrightness(255)
