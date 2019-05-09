@@ -121,6 +121,10 @@ Met Breuer, UES
 [iArtmix](https://fm.hunter.cuny.edu/iartmix-art-sound-tech-4/)  
 [Hunter TV Studio (HN436)](http://www.hunter.cuny.edu/facilities/older-projects/broadcast-media-lab), UES
 
+### May 10-22
+[Sound & Vision Festival](https://www.americandesignclub.com/shows)  
+W 42nd St, Times Square
+
 ### May 16, 7-9pm  
 [IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
 [The Flea](http://theflea.org/), Tribeca 
