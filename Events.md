@@ -125,6 +125,10 @@ Met Breuer, UES
 [Sound & Vision Festival](https://www.americandesignclub.com/shows)  
 W 42nd St, Times Square
 
+### May 11-12  
+[Spring 2019 Student Showcase](https://attending.io/events/spring2019)  
+[School for Poetic Computation](http://sfpc.io/), West Village
+
 ### May 16, 7-9pm  
 [IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
 [The Flea](http://theflea.org/), Tribeca 
