@@ -129,6 +129,10 @@ W 42nd St, Times Square
 [Spring 2019 Student Showcase](https://attending.io/events/spring2019)  
 [School for Poetic Computation](http://sfpc.io/), West Village
 
+### May 15-21
+[Pratt Design Show 2019](https://www.prattshows.org/shows/pratt-shows-design/)  
+[ARC Building, Pratt Main Campus], Clinton Hill
+
 ### May 16, 7-9pm  
 [IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
 [The Flea](http://theflea.org/), Tribeca 
