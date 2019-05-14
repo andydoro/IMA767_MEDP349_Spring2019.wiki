@@ -131,7 +131,7 @@ W 42nd St, Times Square
 
 ### May 15-21
 [Pratt Design Show 2019](https://www.prattshows.org/shows/pratt-shows-design/)  
-[ARC Building, Pratt Main Campus], Clinton Hill
+[ARC Building, Pratt Main Campus](https://www.google.com/maps/place/ARC+Building/@40.6908747,-73.9641411,18z/data=!4m5!3m4!1s0x0:0xc1a08a3f1729b3e0!8m2!3d40.6909149!4d-73.962036), Clinton Hill
 
 ### May 16, 7-9pm  
 [IDM: Space Euphoria](http://bxmc.poly.edu/idmshow/)  
