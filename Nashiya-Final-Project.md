@@ -5,7 +5,10 @@ The light came from an Adafruit Circuit Playground Express. Originally when plan
 My original idea was inspired by this project - https://create.arduino.cc/projecthub/najad/reactive-sound-color-changing-cube-fdf705?ref=platform&ref_id=424_trending___&offset=11
 After trying a few different ways to make the lights interact with sound and even look at tutorials, it wasn’t coming out as I wanted it to. While I could make lights interact/turn on at the interaction with sound, making them interact with sounds at different frequencies was more difficult as I didn’t exactly know how to get the playground to pick up different frequencies and project light based on it – especially given that sounds move rather quickly. I then found someone else do a similar project using the accelerometer in the Circuit playground and this picked up the vibrations of its surroundings so when put on a flat surface, the vibrations from music or something else playing on that table would be picked up and translated into light. The accelerometer can sense tilt, gravity, motion, and taps. In this case the vibrations from the speaker were picked up by the x, y, and z-axis of the playground and each of them was assigned to either the red, green, or blue neopixels. I set the range from 0 to 9.
 
-![](https://github.com/nashiya1/pics/issues/1)
+![Image1](https://github.com/nashiya1/pics/issues/1)
+
+
+![Image1](https://www.google.com/search?q=adafruit&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiGjde8uKbiAhWMTd8KHYU2Dg4Q_AUIEygA&biw=1158&bih=549#imgrc=i4abdFYSdt8xPM:)
 
 
 
