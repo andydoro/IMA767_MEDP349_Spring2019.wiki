@@ -8,7 +8,6 @@ After trying a few different ways to make the lights interact with sound and eve
 ![](https://github.com/nashiya1/pics/issues/1)
 
 
-![Image1](https://github.com/nashiya1/pics/issues/1)
 
 
 I was interested in doing this project because as stated prior, I was interested in seeing a visual representation of sound. Typically, when we visualize sound we picture audio waves. I wanted to see how light could present different ranges of sounds. There is a video attached below of my Circuit Playground after I coded it. Unfortunately, my presentation didn’t look as polished as I wished due to not being able to get my hands on transparent acrylic sticks but I improvised with chopsticks in the end. My vision was to have the light look almost mystical coming from the core of the cube. 
