@@ -60,7 +60,7 @@ It's been fun y'all! I'll leave my code below. I'm looking forward to having cla
 
 CODE:
 
-``#include "Adafruit_APDS9960.h"
+`#include "Adafruit_APDS9960.h"
 Adafruit_APDS9960 apds;
 
 #include <Servo.h> 
@@ -178,4 +178,4 @@ void loop() {
   if (gesture == APDS9960_RIGHT) {
     light(); Serial.println(">");
   };
-} ``
+}`
