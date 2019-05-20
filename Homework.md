@@ -32,6 +32,7 @@ DO:
 * Johns's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Final) 
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-13-Homework:-Button-Puzzle-Final)
 * Nahee's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final)
+* Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Final-Project-%7C-Jessica-Garcia)
 
 ## Week 12
 ### due 4/30
