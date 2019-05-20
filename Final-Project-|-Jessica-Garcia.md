@@ -59,7 +59,7 @@ A little underwhelming of a display, I have to admit. But I'm glad the sensor an
 It's been fun y'all! I'll leave my code below. I'm looking forward to having classes with ya in the future. And @Doro, thanks for making Wednesday nights both informative and literally & figuratively lit.
 
 CODE:
-`#include "Adafruit_APDS9960.h"
+` #include "Adafruit_APDS9960.h"
 Adafruit_APDS9960 apds;
 
 #include <Servo.h> 
@@ -177,4 +177,4 @@ void loop() {
   if (gesture == APDS9960_RIGHT) {
     light(); Serial.println(">");
   };
-}`
+} `
