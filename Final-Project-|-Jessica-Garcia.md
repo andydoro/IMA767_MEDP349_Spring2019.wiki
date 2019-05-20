@@ -9,7 +9,7 @@ I also intended on painting the set, so I used watercolor paper (it's also prett
 
 Sadly I didn't take any photos during this stage-building process so here's a drawing:
 
-[ PICTURE ]
+![](https://scontent-lga3-1.xx.fbcdn.net/v/t1.15752-9/61228943_2282780168704058_1763901540428414976_n.jpg?_nc_cat=106&_nc_ht=scontent-lga3-1.xx&oh=1537b4afa04cf3655c4865cd38ed967e&oe=5D9B4924)
 
 The circuitry took the longest, mostly because this was my first time working with this kind of sensor. I soldered the pins and tried working with a tutorial I found on Adafruit [here](https://learn.adafruit.com/adafruit-apds9960-breakout). When you put the code in, it should spit out the gestures it senses on the Serial Monitor. But when I first tried using it, the device didn't initialize correctly. Professor Doro came to the rescue in the lab and got it working right (even though I honestly don't know what he did differently than what I was already doing, sad reacts only). I was using the Arduino Uno for everything, so I used pins A4 and A5 as a replacement for SCL and SDA.
 
@@ -58,3 +58,123 @@ A little underwhelming of a display, I have to admit. But I'm glad the sensor an
 
 It's been fun y'all! I'll leave my code below. I'm looking forward to having classes with ya in the future. And @Doro, thanks for making Wednesday nights both informative and literally & figuratively lit.
 
+CODE:
+`#include "Adafruit_APDS9960.h"
+Adafruit_APDS9960 apds;
+
+#include <Servo.h> 
+Servo myservo;
+
+const int buttonPin = 8;     // the number of the pushbutton pin
+int timer = 30;           // The higher the number, the slower the timing.
+int ledPins[] = {
+  2, 3, 4, 5, 6
+};       // an array of pin numbers to which LEDs are attached
+int pinCount = 5;           // the number of pins (i.e. the length of the array)
+// the setup function runs once when you press reset or power the board
+
+
+
+void thunder(void) {
+    //int delay(500); the time (in milliseconds) to pause between LEDs
+                       //make smaller for quicker switching and larger for slower
+  digitalWrite(7, HIGH);  //Turns on LED 1  (port 2)
+  delay(10);                //waits delayTime milliseconds
+  digitalWrite(12, HIGH);  //Turns on LED 2  (port 3)
+  delay(30);                //waits delayTime milliseconds
+  digitalWrite(2, HIGH);  //Turns on LED 3 (port 4)
+  delay(20);                //waits delayTime milliseconds
+  digitalWrite(5, HIGH);  //Turns on LED 4 (port 5)
+  delay(40);                //waits delayTime milliseconds
+  digitalWrite(8, HIGH); //Turns on LED 5 (port 6)
+  delay(10);
+  digitalWrite(4, HIGH);  //Turns on LED 1  (port 2)
+  delay(10);                //waits delayTime milliseconds
+  digitalWrite(10, HIGH);  //Turns on LED 2  (port 3)
+  delay(30);                //waits delayTime milliseconds
+  digitalWrite(6, HIGH);  //Turns on LED 3 (port 4)
+  delay(20);                //waits delayTime milliseconds
+  digitalWrite(3, HIGH);  //Turns on LED 4 (port 5)
+  delay(40);                //waits delayTime milliseconds
+  digitalWrite(11, HIGH); //Turns on LED 5 (port 6)
+  delay(10);
+
+  digitalWrite(7, LOW);  //Turns on LED 5 (port 6)
+  delay(20);                //waits delayTime milliseconds
+  digitalWrite(12, LOW);  //Turns on LED 4 (port 5)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(2, LOW);  //Turns on LED 3 (port 4)
+  delay(10);                //waits delayTime milliseconds
+  digitalWrite(5, LOW);  //Turns on LED 2 (port 3)
+  delay(30);               //waits delayTime milliseconds
+  digitalWrite(8, LOW);  //Turns on LED 1 (port 2)
+  delay(10);
+  digitalWrite(4, LOW);  //Turns on LED 1  (port 2)
+  delay(10);                //waits delayTime milliseconds
+  digitalWrite(10, LOW);  //Turns on LED 2  (port 3)
+  delay(30);                //waits delayTime milliseconds
+  digitalWrite(6, LOW);  //Turns on LED 3 (port 4)
+  delay(20);                //waits delayTime milliseconds
+  digitalWrite(3, LOW);  //Turns on LED 4 (port 5)
+  delay(40);                //waits delayTime milliseconds
+  digitalWrite(11, LOW); //Turns on LED 5 (port 6)
+  delay(10);
+}
+
+void light(void) {
+  digitalWrite(2, HIGH);  //Turns on LED 1  (port 2)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(3, HIGH);  //Turns on LED 2  (port 3)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(4, HIGH);  //Turns on LED 3 (port 4)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(5, HIGH);  //Turns on LED 4 (port 5)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(6, HIGH); //Turns on LED 5 (port 6)
+  delay (50);
+  digitalWrite(7, HIGH);  //Turns on LED 1  (port 2)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(8, HIGH);  //Turns on LED 2  (port 3)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(10, HIGH);  //Turns on LED 3 (port 4)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(11, HIGH);  //Turns on LED 4 (port 5)
+  delay(50);                //waits delayTime milliseconds
+  digitalWrite(12, HIGH); //Turns on LED 5 (port 6)
+  delay (50);
+
+}
+
+void setup() {
+  Serial.begin(115200);
+
+  if (!apds.begin()) {
+    Serial.println("failed to initialize device! Please check your wiring.");
+  }
+  else Serial.println("Device initialized!");
+
+  //gesture mode will be entered once proximity mode senses something close
+  apds.enableProximity(true);
+  apds.enableGesture(true);
+
+myservo.attach(9);
+
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  //read a gesture from the device
+  uint8_t gesture = apds.readGesture();
+ if (gesture == APDS9960_DOWN) {
+    myservo.write(180); Serial.println("v");
+  };
+  if (gesture == APDS9960_UP) {
+    myservo.write(0); Serial.println("^");
+  };
+  if (gesture == APDS9960_LEFT) {
+    thunder(); Serial.println("<");
+  };
+  if (gesture == APDS9960_RIGHT) {
+    light(); Serial.println(">");
+  };
+}`
