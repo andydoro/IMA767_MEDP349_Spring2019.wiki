@@ -1,6 +1,9 @@
+![](https://s3.ap-northeast-2.amazonaws.com/lapses/naheeimages/proto.png)
+
 videos:
 1) control page : [https://youtu.be/ThK4CshL6LE](https://youtu.be/ThK4CshL6LE)
 2) working displays : [https://youtu.be/_IocpaKLLVA](https://youtu.be/_IocpaKLLVA)
+3) on user : [https://youtu.be/iwJHnCNuKW4](https://youtu.be/iwJHnCNuKW4)
 
 **What still needs to be done?**
 
