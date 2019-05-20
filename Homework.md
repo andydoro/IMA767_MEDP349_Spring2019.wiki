@@ -33,6 +33,8 @@ DO:
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-13-Homework:-Button-Puzzle-Final)
 * Nahee's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final)
 * Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Final-Project-%7C-Jessica-Garcia)
+* Nashiya's [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-Final-Project)
+
 
 ## Week 12
 ### due 4/30
@@ -88,6 +90,7 @@ Think of this as a simulation of your final project that exists in the playteste
 * James's [Homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-04.09)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-10-Homework)
 * Kaila's [final proposal](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Final-Project-Proposal:-Interactive-World-Map)
+* Nashiya's [proposal](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-Final-Proposal)
 
 ## Week 8
 ### due 4/3
@@ -136,6 +139,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * Cynthia - [Ginger Light Chandelier](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/ginger-light-chandelier)
 * Jessica's [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-7:-Midterm-Project-%7C-Jessica-Garcia)
 * Kaila's [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Kaila's-Midterm)
+* Nashiya's [midterm](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-Midterm)
 
 ## Week 6
 ### due 3/12
