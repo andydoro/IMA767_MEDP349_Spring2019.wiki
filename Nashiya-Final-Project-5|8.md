@@ -10,4 +10,4 @@ https://drive.google.com/file/d/1ySYU9Yzb4jLCIcams3XTJ1a5AxB2DQQV/view?usp=shari
 
 I was interested in doing this project because as stated prior, I was interested in seeing a visual representation of sound. Typically, when we visualize sound we picture audio waves. I wanted to see how light could present different ranges of sounds. There is a video attached below of my Circuit Playground after I coded it. Unfortunately, my presentation didn’t look as polished as I wished due to not being able to get my hands on transparent acrylic sticks but I improvised with chopsticks in the end. My vision was to have the light look almost mystical coming from the core of the cube. 
 
-https://drive.google.com/file/d/1lApLUKO09CUBoa1Ew4pCvUYeWrd7SVsS/view?usp=sharing
+https://drive.google.com/file/d/1vRjnWQ68OBCcoIn2tkPmMDyy7BuQRaZt/view?usp=sharing
