@@ -5,9 +5,9 @@ The light came from an Adafruit Circuit Playground Express. Originally when plan
 My original idea was inspired by this project - https://create.arduino.cc/projecthub/najad/reactive-sound-color-changing-cube-fdf705?ref=platform&ref_id=424_trending___&offset=11
 After trying a few different ways to make the lights interact with sound and even look at tutorials, it wasn’t coming out as I wanted it to. While I could make lights interact/turn on at the interaction with sound, making them interact with sounds at different frequencies was more difficult as I didn’t exactly know how to get the playground to pick up different frequencies and project light based on it – especially given that sounds move rather quickly. I then found someone else do a similar project using the accelerometer in the Circuit playground and this picked up the vibrations of its surroundings so when put on a flat surface, the vibrations from music or something else playing on that table would be picked up and translated into light. The accelerometer can sense tilt, gravity, motion, and taps. In this case the vibrations from the speaker were picked up by the x, y, and z-axis of the playground and each of them was assigned to either the red, green, or blue neopixels. I set the range from 0 to 9.
 
-https://drive.google.com/file/d/1ySYU9Yzb4jLCIcams3XTJ1a5AxB2DQQV/view?usp=sharing
+A picture of my code can be found [here](https://drive.google.com/file/d/1ySYU9Yzb4jLCIcams3XTJ1a5AxB2DQQV/view?usp=sharing)
 
 
 I was interested in doing this project because as stated prior, I was interested in seeing a visual representation of sound. Typically, when we visualize sound we picture audio waves. I wanted to see how light could present different ranges of sounds. There is a video attached below of my Circuit Playground after I coded it. Unfortunately, my presentation didn’t look as polished as I wished due to not being able to get my hands on transparent acrylic sticks but I improvised with chopsticks in the end. My vision was to have the light look almost mystical coming from the core of the cube. 
 
-https://drive.google.com/file/d/1vRjnWQ68OBCcoIn2tkPmMDyy7BuQRaZt/view?usp=sharing
+[A video of it in action!](https://drive.google.com/file/d/1vRjnWQ68OBCcoIn2tkPmMDyy7BuQRaZt/view?usp=sharing)
