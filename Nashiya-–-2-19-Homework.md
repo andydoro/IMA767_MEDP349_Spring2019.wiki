@@ -55,3 +55,6 @@ void loop() {
     delay(15);
   }
 }
+
+
+For my midterm, I'd like to create a lamp that plays with diffusing light. There are two things I have in mind particularly, not to recreate, but as inspiration I suppose. One was the star constellation projector where there were glass covers with paint, shielding light in the middle and giving off the projections. The other thing I have in mind is this chime I used to have in my living room when I was younger - it was made of capiz shells and I used to love how the light would hit it/reflect on it. My overall rough idea for what I want to do for the midterm is kind of a combination of both, I want to have a closed structure with the light in the middle like the projector and I want to make this structure using capiz shells. If the material will allow, I hope to make holes in the shells so that the light may shine through them as well - if not I still expect that the light will look nice through the shells. 
