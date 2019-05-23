@@ -1,3 +1,5 @@
+```cpp
+
 //led pin variables
 
   int ledPins[] = {2,3,4,5,6,7};
@@ -33,7 +35,7 @@ void oneOnAtATime(){
     delay(delayTime);
   }
 }
-  
+```  
 
 Link to video –
 https://drive.google.com/file/d/1Kwcs_nOXg1SNBOWHbx_icJo2f8L0Xfhr/view?usp=sharing
