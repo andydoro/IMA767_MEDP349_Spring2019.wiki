@@ -34,6 +34,7 @@ DO:
 * Nahee's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-final)
 * Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Final-Project-%7C-Jessica-Garcia)
 * Nashiya's [final project](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-Final-Project)
+* Kaila's [final](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Kaila's-Final)
 
 
 ## Week 12
