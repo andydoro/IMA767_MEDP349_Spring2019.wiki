@@ -159,6 +159,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-6-Homework)
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-Servo-modification)
 * Cynthia's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Servo-Hand-Waver-(No-Reservations))
+* Nashiya's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya---3%7C12-Homework)
 
 ## Week 5
 ### due 3/5
@@ -213,6 +214,10 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2.27-Richard-Lu)
 * Cynthia's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Array-with-7-LEDs)
 * Nahee's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nahee's-week4)
+* Nashiya's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya---2%7C26-Homework)
+
+
+
 ## Week 3 
 ### due 2/19
 
