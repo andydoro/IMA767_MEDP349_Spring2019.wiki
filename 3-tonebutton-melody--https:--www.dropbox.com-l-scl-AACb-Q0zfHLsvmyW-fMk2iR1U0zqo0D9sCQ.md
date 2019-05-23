@@ -1,4 +1,4 @@
-`[code]
+```cpp
 /*
   Button
 
@@ -73,5 +73,5 @@ void loop() {
     digitalWrite(ledPin, LOW);// turn LED off:
   }
 }
-[/code]`
+```
 https://www.dropbox.com/s/rxf7z68zcy594eb/3%20tone%20melody.MOV?dl=0
