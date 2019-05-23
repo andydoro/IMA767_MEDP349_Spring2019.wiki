@@ -1,4 +1,4 @@
-
+```cpp
 int sensorPin = A1;    // select the input pin for the potentiometer
 int ledPin = 13;      // select the pin for the LED
 int sensorValue = 0;  // variable to store the value coming from the sensor
@@ -22,6 +22,7 @@ void loop() {
   // stop the program for for <sensorValue> milliseconds:
   delay(potValue);
 }
+```
 
 A picture of the set up [here](https://drive.google.com/file/d/1jdWPwk_yVGWyZU5ri6jDJNFoJ0etpj1u/view?usp=sharing)
 
