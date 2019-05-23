@@ -6,7 +6,7 @@ Here are the [slides](https://docs.google.com/presentation/d/1fWx_bmhz7s_RDN4a9x
 
 This is the code I used for my project:
  
-```
+```python
 # Interactive Map
 # for Adafruit Circuit Playground express
 # with CircuitPython
