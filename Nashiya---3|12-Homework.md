@@ -1,3 +1,4 @@
+```cpp
 /* Sweep
  by BARRAGAN <http://barraganstudio.com>
  This example code is in the public domain.
@@ -29,7 +30,7 @@ void loop() {
     delay(5);                       // waits 15ms for the servo to reach the position
   }
 }
-
+```
 
 For this assignment, I just played around with the degrees/position and delay times. In my submission, I kept the positions to 180 degrees and changed the delay times to 10 and 5 milliseconds which I found mimicked the sounds of a copier machine when it is making copies. 
 
