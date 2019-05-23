@@ -187,6 +187,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * John's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/John-Romano-BME280-And-Midterm-Update)
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-5-Homework)
 * Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-3.6-Richard-Lu)
+* Nashiya's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya---3%7C6-Homework)
 
 ## Week 4
 ### due 2/26
@@ -239,6 +240,9 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * Belinda's [homework](https://github.com/liangbelinda/creativecode/wiki/Week-3-Homework)
 * Richard's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-2.20-Richard-Lu)
 * Jessica's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Homework-3-%7C-Jessica-Garcia)
+* Nashiya's [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-%E2%80%93-2%7C19-Homework)
+
+
 ## Week 2
 
 ### due 2/12
@@ -267,6 +271,7 @@ BRING: your Arduino kits to the next class. **There will be a lab portion of the
 * Kaila - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Week-%232:-8-LEDs-and-4-digit-7-segment-display)
 * Jamika - [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Jamika-HW2)
 * Belinda [homework](https://github.com/liangbelinda/creativecode/wiki/Week-2-Homework)
+* Nashiya [homework](https://github.com/andydoro/IMA767_MEDP349_Spring2019/wiki/Nashiya-%E2%80%93-2%7C12-Homework)
 
 ## Week 1
 
