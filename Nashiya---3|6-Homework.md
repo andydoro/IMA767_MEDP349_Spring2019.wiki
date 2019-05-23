@@ -1,3 +1,4 @@
+```cpp
 /***************************************************************************
   This is a library for the BME280 humidity, temperature & pressure sensor
 
@@ -82,6 +83,6 @@ void printValues() {
 
     Serial.println();
 }
-
+```
 
 I mostly tested out the BME280 using the test in the library and I changed the temperature to show in Fahrenheit. I also changed the delay time so I could get a better read of how much the temp, pressure, and humidity change in larger intervals of time. One output I have been eyeing in my kit that I wanted to maybe see how I can connect to this project was the motor with the little fan. I wanted to code that with temperatures but when I went to google how to even connect the motor I basically got intimidated.
